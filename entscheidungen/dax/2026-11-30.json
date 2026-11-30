@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-11-30",
+ "richtung": "long",
+ "score": 5,
+ "grund": "Starke US-Vorgaben mit Tech-Erholung, feste Futures und Asien-Rally überwiegen den Bear-Trend und den schwachen Einzelhandel.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "Nasdaq 100 +2,61 %, S&P 500 +1,60 %; Futures S&P +0,78 %, Nasdaq +1,25 %",
+   "wirkung": "rueckenwind",
+   "grund": "Breite Tech-Erholung, Futures legen nach"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.606 (+0,65 %), Eröffnung n/v",
+   "wirkung": "rueckenwind",
+   "grund": "Lücke nach oben, Infineon und Siemens Energy vorbörslich gesucht"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +2,32 %, Shanghai +1,89 %, CSI 300 +1,26 %, Hang Seng +0,66 %",
+   "wirkung": "rueckenwind",
+   "grund": "Breite Gewinne trotz schwacher China-PMI"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "DE-Einzelhandel Okt. +0,5 % vs. Prognose +1,5 %",
+   "wirkung": "gegenwind",
+   "grund": "Konsum bleibt schwach, Markteffekt meist gering"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 9.12.: 99 % für +25 Bp.; EZB 2,50 %",
+   "wirkung": "gegenwind",
+   "grund": "Zinserhöhungen eingepreist, US-Arbeitsmarktdaten diese Woche"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,28 % (+1 Bp.), US 10J 4,94 % (+1 Bp.)",
+   "wirkung": "neutral",
+   "grund": "Kaum Bewegung"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG +0,12 %, LQD −0,28 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stresssignal"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 91,79 (−3,82 %), EUR/USD 1,0913 (−0,53 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Fallendes Öl und schwächerer Euro helfen Exporteuren"
+  },
+  {
+   "name": "Trend",
+   "wert": "DAX 25.441 unter 21-T (25.877), über 50-T (25.578) und 200-T (25.003); großer Trend Bear seit 17.11.",
+   "wirkung": "gegenwind",
+   "grund": "Großer Trend Bear widerspricht Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 17.11.: S&P lev. netto −235 Tsd. (+68 Tsd.)",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Infineon, Siemens Energy vorbörslich fest",
+   "wirkung": "rueckenwind",
+   "grund": "KI-/Halbleiter-Erholung"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Dollar bleibt gestützt, Ölprämie schwindet",
+   "wirkung": "neutral",
+   "grund": "Gemischt"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "DE-Inflation 14:00, Lagarde 15:30, Chicago PMI 15:45",
+   "wirkung": "neutral",
+   "grund": "Mittleres Ereignisrisiko"
+  }
+ ],
+ "vola_pct": 18.34,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-11-27, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25606,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25606,
+  "zeit": 1796025844,
+  "zeit_iso": "2026-11-30T08:04:04.192000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.992,
+ "vortag": {
+  "schluss": 25441.2402,
+  "hoch": 25472.18,
+  "tief": 25292.76,
+  "tag": "2026-11-27"
+ },
+ "sigma_punkte": 295,
+ "spanne": [
+  25311,
+  25901
+ ],
+ "ergebnis": null
+}

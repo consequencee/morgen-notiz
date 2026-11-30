@@ -106,5 +106,17 @@
   25134,
   25652
  ],
- "ergebnis": null
+ "ergebnis": {
+  "einstieg": 25393,
+  "schluss": 25441.2402,
+  "bewegung_punkte": 48,
+  "eroeffnung": 25409.54,
+  "hoch": 25472.18,
+  "tief": 25292.76,
+  "in_spanne": true,
+  "ausgang": "Schluss",
+  "punkte": 48,
+  "richtig": true,
+  "punkte_ohne_marken": 48
+ }
 }
