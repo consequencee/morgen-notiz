@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-27",
+ "stand": "2026-11-30",
  "regeln": "NYSE bis 16:00 New York; Richtung vom Kurs zur Notiz bis Schluss; Range ±1 σ",
  "gesamt": {
   "trades": 15,
@@ -278,6 +278,11 @@
    "ausgang": "kein Handel (Börse geschlossen)",
    "punkte": 0,
    "richtig": null
+  },
+  {
+   "datum": "2026-11-27",
+   "richtung": "long",
+   "score": 5
   }
  ]
 }

@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-11-30",
+ "richtung": "long",
+ "score": 3,
+ "grund": "Breite Vorgaben aus Asien und Europa sowie Goldman Sachs und Caterpillar tragen den Dow, die eingepreiste Fed-Erhöhung, hohe Renditen und der Bear-Trend bremsen.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Lücke +0,47 %, seit Eröffnung −0,12 %",
+   "wirkung": "neutral",
+   "grund": "Positive Lücke, aber in den ersten Minuten leicht abgegeben"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +94 Pkt., GS +88, CAT +86",
+   "wirkung": "rueckenwind",
+   "grund": "Zwei Schwergewichte tragen den Index"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Chicago PMI 15:45 (Prognose 54,2)",
+   "wirkung": "neutral",
+   "grund": "Bis zur Notiz keine US-Daten"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,22 %, ESX50 +0,37 %, Nikkei +2,32 %, Shanghai +1,89 %",
+   "wirkung": "rueckenwind",
+   "grund": "Freundliche Vorgaben"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "104 % für +25 Bp. am 9.12.",
+   "wirkung": "gegenwind",
+   "grund": "Fed-Erhöhung voll eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "2J 4,75 %, 10J 4,95 % (+2 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "Renditen nahe 5 %"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,08 %, LQD −0,04 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 84,71 (+1,96 %), Brent 89,42 (−6,31 %), EUR/USD 1,0889 (−0,76 %)",
+   "wirkung": "neutral",
+   "grund": "Gemischt, Dollar fester"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21-/50-Tage, knapp über 200-Tage; großer Trend Bear",
+   "wirkung": "gegenwind",
+   "grund": "Bear seit 28.10."
+  },
+  {
+   "name": "Positionierung",
+   "wert": "n/v",
+   "wirkung": "neutral",
+   "grund": "CFTC nicht erreichbar"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "keine Zahlen heute",
+   "wirkung": "neutral",
+   "grund": "Keine eigenen Meldungen gefunden"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Dollar bleibt gestützt",
+   "wirkung": "neutral",
+   "grund": "Fed-Erhöhungen eingepreist, Arbeitsmarktdaten im Fokus"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "Fed-Schweigephase, 3M-Bill-Auktion 17:30",
+   "wirkung": "neutral",
+   "grund": "Kein großes Ereignis"
+  }
+ ],
+ "vola_pct": 12.89,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 50951,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50951,
+  "zeit": 1796049181,
+  "zeit_iso": "2026-11-30T14:33:01+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.992,
+ "vortag": {
+  "schluss": 50774.9414,
+  "hoch": 50830.19,
+  "tief": 50398.29,
+  "tag": "2026-11-27"
+ },
+ "sigma_punkte": 412,
+ "spanne": [
+  50539,
+  51363
+ ],
+ "ergebnis": null
+}
