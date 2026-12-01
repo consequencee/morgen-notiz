@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-01",
+ "richtung": "short",
+ "score": 3,
+ "grund": "Das Eröffnungsplus preist die US-Chiprally schon ein; steigende US-Renditen, Fed-Zinserhöhungserwartung und der Bear-Trend sprechen wie gestern für ein Abbröckeln.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 +0,65 %, Nasdaq 100 +1,27 %, S&P-Future +0,24 %",
+   "wirkung": "rueckenwind",
+   "grund": "Chipwerte setzen Erholung fort"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.565 (+0,75 %), Eröffnung n/v",
+   "wirkung": "neutral",
+   "grund": "Plus schon eingepreist; gestern +0,59 % Eröffnung, Schluss −0,27 %"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +0,47 %, CSI 300 −0,78 %, Hang Seng −0,51 %",
+   "wirkung": "neutral",
+   "grund": "gemischt"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "DE-Inflation Nov 2,6 % (Okt 2,8 %); US-BIP 4,3 % vs 3,4 %",
+   "wirkung": "neutral",
+   "grund": "Inflation sinkt, US-Wachstum stützt Zinserhöhungen"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 9.12.: 107 % für +25 Bp.; EZB evtl. Dez-Erhöhung",
+   "wirkung": "gegenwind",
+   "grund": "Straffung beider Notenbanken"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 10J 4,97 % (+4 Bp.), Bund 10J 3,26 % (±0)",
+   "wirkung": "gegenwind",
+   "grund": "US-Renditen steigen"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,01 %, LQD −0,03 %",
+   "wirkung": "neutral",
+   "grund": "kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 89,24 (Kontraktwechsel), EUR/USD 1,0917 (−0,15 %)",
+   "wirkung": "neutral",
+   "grund": "schwächerer Euro hilft Exporteuren leicht"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21-T (25.855), am 50-T (25.574), über 200-T; großer Trend Bear",
+   "wirkung": "gegenwind",
+   "grund": "Bear passt zu Short"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 24.11. ohne Extreme",
+   "wirkung": "neutral",
+   "grund": "keine Signalwirkung"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "keine großen Meldungen der Schwergewichte",
+   "wirkung": "neutral",
+   "grund": "MTU gestern schwach"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: alles dreht sich um Zinsen, Fed-Erhöhung gestützt",
+   "wirkung": "gegenwind",
+   "grund": "Zinsdruck"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "11:00 Eurozone-Inflation, 16:00 ISM Industrie, JOLTS",
+   "wirkung": "neutral",
+   "grund": "mittleres Ereignisrisiko"
+  }
+ ],
+ "vola_pct": 15.43,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-11-30, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25565,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25565,
+  "zeit": 1796112337,
+  "zeit_iso": "2026-12-01T08:05:37.749000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.989,
+ "vortag": {
+  "schluss": 25373.6797,
+  "hoch": 25619.03,
+  "tief": 25359.51,
+  "tag": "2026-11-30"
+ },
+ "sigma_punkte": 247,
+ "spanne": [
+  25318,
+  25812
+ ],
+ "ergebnis": null
+}
