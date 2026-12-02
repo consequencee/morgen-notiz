@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-02",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Breite Gewinne der Dow-Schwergewichte (+245 Pkt., Gesundheitswerte vorn), festes Europa und gekaufte Eröffnung überwiegen die steigenden Renditen und den Bear-Trend.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Lücke +0,03 %, seit Eröffnung +0,36 %",
+   "wirkung": "rueckenwind",
+   "grund": "Eröffnung am Tagestief, danach stetig aufwärts"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +245 Pkt.",
+   "wirkung": "rueckenwind",
+   "grund": "Amgen +88, UNH +36, Visa +26, Merck +24; nur Nvidia -25 und Microsoft -15 bremsen"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "ADP 76K vs. Prognose 80K",
+   "wirkung": "neutral",
+   "grund": "leicht schwächer, dämpft Zinsangst kaum"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,75 %, Euro Stoxx 50 +0,99 %, Nikkei +0,46 %",
+   "wirkung": "rueckenwind",
+   "grund": "Europa fest, Asien gemischt"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "105 % für +25 Bp. am 9.12.",
+   "wirkung": "gegenwind",
+   "grund": "Erhöhung voll eingepreist, weitere im Januar zu 73 %"
+  },
+  {
+   "name": "Renditen",
+   "wert": "2J 4,87 % (+3 Bp.), 10J 5,09 % (+3 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "10J über 5 %"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG -0,06 %, LQD -0,18 % (FRED n/v)",
+   "wirkung": "neutral",
+   "grund": "kein Stress erkennbar"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 87,45 (+1,2 %), Brent 93,13 (-1,75 %), EUR/USD 1,0855",
+   "wirkung": "neutral",
+   "grund": "Öl uneinheitlich, Dollar etwas fester"
+  },
+  {
+   "name": "Trend",
+   "wert": "auf 21-Tage-Schnitt, unter 50-, über 200-Tage-Schnitt; großer Trend Bear",
+   "wirkung": "gegenwind",
+   "grund": "Bear seit 28.10. gegen Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 24.11. S&P lev -232.437",
+   "wirkung": "neutral",
+   "grund": "keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Amgen Konferenz-Optimismus, Salesforce nach Schluss",
+   "wirkung": "rueckenwind",
+   "grund": "Gesundheitswerte gesucht"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: 10J Richtung 5,25 %",
+   "wirkung": "gegenwind",
+   "grund": "Zinsdruck bleibt"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "EIA 16:30, Lane/Schnabel, CRM nach Schluss",
+   "wirkung": "neutral",
+   "grund": "kein Fed-Entscheid"
+  }
+ ],
+ "vola_pct": 9.21,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 51138,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 51138,
+  "zeit": 1796221980,
+  "zeit_iso": "2026-12-02T14:33:00+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.992,
+ "vortag": {
+  "schluss": 50935.3281,
+  "hoch": 51070.89,
+  "tief": 50703.33,
+  "tag": "2026-12-01"
+ },
+ "sigma_punkte": 296,
+ "spanne": [
+  50842,
+  51434
+ ],
+ "ergebnis": null
+}
