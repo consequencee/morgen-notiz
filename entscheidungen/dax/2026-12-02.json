@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-02",
+ "richtung": "short",
+ "score": 4,
+ "grund": "Nasdaq-Futures fallen nach der Huang-Anhörung um 1,1 %, Öl und Renditen steigen; das Indikationsplus von 0,24 % preist das nicht ein.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 +0,81 %, Nasdaq 100 +1,69 %; Futures S&P −0,40 %, Nasdaq −1,09 %",
+   "wirkung": "gegenwind",
+   "grund": "Starker Schluss, aber Futures drehen nach Kritik an Huang deutlich ins Minus"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.619 (+0,24 %), Eröffnung n/v",
+   "wirkung": "neutral",
+   "grund": "Kleines Plus, 50-Tage-Linie 25.574–25.638 als Bremse"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +0,46 %, Shanghai +0,40 %, CSI 300 −0,15 %, Hang Seng −0,66 %",
+   "wirkung": "neutral",
+   "grund": "Gemischt"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "ISM Industrie 55,4 vs. 55,0; Eurozone Kerninflation 2,4 %",
+   "wirkung": "neutral",
+   "grund": "Starke US-Daten treiben Zinsen, tiefe EZ-Inflation entlastet"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 09.12.: 107 % für +25 Bp.; Januar 69 %, März 75 %",
+   "wirkung": "gegenwind",
+   "grund": "Weitere Fed-Erhöhungen werden eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 10J 5,06 % (+1 Bp., gestern +13 Bp.), Bund 10J 3,35 % (+2 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "US 10J über 5 %"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG −0,50 %, LQD −1,08 %",
+   "wirkung": "gegenwind",
+   "grund": "Anleihe-ETFs schwach, eher Zins- als Kreditstress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent ca. 93–95,5 USD, gestern +4,8 %; EUR/USD 1,0866 (−0,16 %)",
+   "wirkung": "gegenwind",
+   "grund": "Angriffe im Persischen Golf, Inflationsdruck"
+  },
+  {
+   "name": "Trend",
+   "wert": "Unter 21-Tage-Schnitt 25.835, über 50T 25.574 und 200T 25.006; großer Trend Bear seit 17.11.",
+   "wirkung": "rueckenwind",
+   "grund": "Bear passt zur Short-Richtung"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 24.11.: keine Extreme",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Munich Re Sell (Goldman), MTU Neutral (JPM), Siemens Energy Buy (Citi)",
+   "wirkung": "neutral",
+   "grund": "Gemischte Analystenurteile"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: US 10J über 5 % und mehr kommt; Dollar fest",
+   "wirkung": "gegenwind",
+   "grund": "Zinsdruck"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "09:40 Lagarde, 11:00 EZ-Arbeitslosigkeit, 14:15 ADP, 16:00 Lane",
+   "wirkung": "neutral",
+   "grund": "Kein Top-Termin"
+  }
+ ],
+ "vola_pct": 12.97,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-01, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25619,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25619,
+  "zeit": 1796198714,
+  "zeit_iso": "2026-12-02T08:05:14.767000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.99,
+ "vortag": {
+  "schluss": 25558.8008,
+  "hoch": 25594.91,
+  "tief": 25429.85,
+  "tag": "2026-12-01"
+ },
+ "sigma_punkte": 208,
+ "spanne": [
+  25411,
+  25827
+ ],
+ "ergebnis": null
+}
