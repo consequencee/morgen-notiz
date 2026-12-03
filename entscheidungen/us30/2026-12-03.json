@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-03",
+ "richtung": "short",
+ "score": 4,
+ "grund": "Salesforce-Absturz und schwache Finanzwerte drücken den Dow um rund 450 Punkte, die Fed-Erhöhung am 9.12. ist voll eingepreist und der große Trend steht auf Bear.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Lücke −0,79 %, seit Eröffnung −0,05 %",
+   "wirkung": "gegenwind",
+   "grund": "Tiefe Eröffnung, keine Erholung in den ersten Minuten"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe −453 Pkt., Salesforce −126, Goldman −81",
+   "wirkung": "gegenwind",
+   "grund": "Breite Schwäche bei Software und Finanzwerten"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Erstanträge 181K vs. 192K",
+   "wirkung": "neutral",
+   "grund": "Starker Arbeitsmarkt stützt Konjunktur, aber auch die Fed-Erhöhung"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,04 %, Euro Stoxx −0,04 %, Nikkei +1,61 %",
+   "wirkung": "neutral",
+   "grund": "Europa flach, Asien gemischt"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "9.12.: 103 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "Erhöhung voll eingepreist, weitere im Januar zu 73 %"
+  },
+  {
+   "name": "Renditen",
+   "wert": "2J 4,84 %, 10J 5,06 % (−2 Bp.)",
+   "wirkung": "neutral",
+   "grund": "Leicht fallend, aber über 5 %"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,07 %, LQD +0,17 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 90,66 (−4,90 %), WTI 85,03, EUR/USD 1,0815",
+   "wirkung": "rueckenwind",
+   "grund": "Fallendes Öl entlastet, Dollar fester"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21- und 50-Tage-Schnitt, knapp über 200er; großer Trend Bear seit 28.10.",
+   "wirkung": "rueckenwind",
+   "grund": "Bear-Trend passt zur Richtung Short"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 24.11.: keine Extreme",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Salesforce −10,7 % nach Ausblick, IBM +4,1 %",
+   "wirkung": "gegenwind",
+   "grund": "Schwacher Q4-Ausblick, Krypto-Ausverkauf belastet Banken"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Realzinsen nahe Jahreshoch",
+   "wirkung": "gegenwind",
+   "grund": "Hohe Realzinsen treiben Renditen"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "16:00 ISM Dienste, Arbeitsmarktbericht morgen",
+   "wirkung": "neutral",
+   "grund": "Kein Fed-Entscheid, Fed in Schweigephase"
+  }
+ ],
+ "vola_pct": 11.11,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 50825,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50825,
+  "zeit": 1796308389,
+  "zeit_iso": "2026-12-03T14:33:09+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.992,
+ "vortag": {
+  "schluss": 51257.3203,
+  "hoch": 51429.33,
+  "tief": 50952.09,
+  "tag": "2026-12-02"
+ },
+ "sigma_punkte": 354,
+ "spanne": [
+  50471,
+  51179
+ ],
+ "ergebnis": null
+}

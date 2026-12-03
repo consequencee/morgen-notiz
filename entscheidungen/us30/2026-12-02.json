@@ -106,5 +106,17 @@
   50842,
   51434
  ],
- "ergebnis": null
+ "ergebnis": {
+  "einstieg": 51138,
+  "schluss": 51257.3203,
+  "bewegung_punkte": 119,
+  "eroeffnung": 50952.09,
+  "hoch": 51429.33,
+  "tief": 50952.09,
+  "in_spanne": true,
+  "ausgang": "Schluss",
+  "punkte": 119,
+  "richtig": true,
+  "punkte_ohne_marken": 119
+ }
 }
