@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-03",
+ "richtung": "long",
+ "score": 3,
+ "grund": "Relative Stärke nach der Erholungswoche, fallender Ölpreis und schwächerer Euro überwiegen knapp steigende Renditen, SAP-Belastung und den Bear-Trend.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 −0,04 %, Nasdaq 100 −0,57 %; Futures S&P −0,21 %, Nasdaq +0,21 %",
+   "wirkung": "neutral",
+   "grund": "Chipwerte schwach (SOX −2,5 %), Breite stabil, Dow +0,63 %"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.877, +0,29 % zum Vortagesschluss; Eröffnung n/v",
+   "wirkung": "rueckenwind",
+   "grund": "DAX setzt Erholung leicht fort, unabhängig von US-Tech"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +1,61 %, Shanghai −0,10 %, CSI 300 −0,40 %, Hang Seng −0,68 %",
+   "wirkung": "neutral",
+   "grund": "Japan stark, China/Hongkong schwächer"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "Heute noch keine Ist-Werte; PMIs ab 9:55",
+   "wirkung": "neutral",
+   "grund": "Deutschland-PMI Dienste mit hoher Prognose (54,0)"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 9.12.: 104 % für +25 Bp. eingepreist; EZB 2,50 %",
+   "wirkung": "gegenwind",
+   "grund": "Straffungszyklus läuft weiter"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,32 % (Vortag 3,31 %), US 10J 5,08 %",
+   "wirkung": "gegenwind",
+   "grund": "Hohes Niveau, ING sieht weiter Aufwärtsdruck"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG +0,12 %, LQD +0,06 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress erkennbar"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 92,21 (−3,27 %), EUR/USD 1,0817 (−0,39 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Billigeres Öl und schwächerer Euro helfen Exporteuren"
+  },
+  {
+   "name": "Trend",
+   "wert": "Über 21-, 50- und 200-Tage-Schnitt; großer Trend Bear seit 17.11.",
+   "wirkung": "neutral",
+   "grund": "Kurzfristig aufwärts, großer Trend dagegen"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 24.11.: Hebel-Fonds S&P netto −232.437",
+   "wirkung": "neutral",
+   "grund": "Keine auffälligen Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "SAP vorbörslich −2 % nach Salesforce-Ausblick",
+   "wirkung": "gegenwind",
+   "grund": "Schwergewicht belastet"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Renditen real getrieben, Dollar dominiert",
+   "wirkung": "gegenwind",
+   "grund": "Gegenwind von der Zinsseite"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "PMIs, Lagarde 10:00, US-ISM Dienste 16:00",
+   "wirkung": "neutral",
+   "grund": "Kein Top-Termin wie EZB/NFP/CPI"
+  }
+ ],
+ "vola_pct": 12.49,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-02, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25877,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25877,
+  "zeit": 1796285100,
+  "zeit_iso": "2026-12-03T08:05:00.853000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.99,
+ "vortag": {
+  "schluss": 25801.2402,
+  "hoch": 25840.18,
+  "tief": 25568.54,
+  "tag": "2026-12-02"
+ },
+ "sigma_punkte": 203,
+ "spanne": [
+  25674,
+  26080
+ ],
+ "ergebnis": null
+}
