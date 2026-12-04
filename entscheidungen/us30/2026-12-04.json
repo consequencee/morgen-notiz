@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-04",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Rotation aus KI-Werten in Dow-Substanzwerte plus fallende Renditen nach schwachen Payrolls überwiegen den Tech-Ausverkauf und den Bear-Trend.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 51.143 (−0,03 %), jetzt 51.297 (+0,3 % seit Eröffnung)",
+   "wirkung": "rueckenwind",
+   "grund": "Dow steigt trotz schwacher Nasdaq gleich nach der Eröffnung."
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +194 Pkt.; CAT −71, NVDA −61, MSFT −51, AMGN +54, UNH +42, CRM +41",
+   "wirkung": "rueckenwind",
+   "grund": "Breite Gewinne bei Gesundheit, Versicherern, Konsum gleichen Tech-Verluste mehr als aus."
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Payrolls −6K vs. 92K; Arbeitslosenquote 4,0 % vs. 4,1 %",
+   "wirkung": "neutral",
+   "grund": "Schwacher Arbeitsmarkt drückt Renditen, aber Konjunktursorge; Quote nur wegen geringerer Beteiligung niedriger."
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,63 %, Euro Stoxx +0,21 %; Nikkei −2,70 %, CSI 300 −1,33 %",
+   "wirkung": "neutral",
+   "grund": "Europa fest, Asien über Nacht durch KI-Abverkauf schwach."
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 09.12.: 103 % für +25 Bp.; Jan. 69 %",
+   "wirkung": "gegenwind",
+   "grund": "Straffungspfad bleibt eingepreist, Fed in Schweigephase."
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,82 %, 10J 5,04 % (−4 Bp.)",
+   "wirkung": "rueckenwind",
+   "grund": "Fallende Renditen entlasten zinssensible Substanzwerte."
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,05 %, LQD +0,23 % (FRED n/v)",
+   "wirkung": "neutral",
+   "grund": "Kein Stress an den Kreditmärkten."
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 82,30 (−2,4 %), Brent 87,86 (−5,5 %), EUR/USD 1,0827",
+   "wirkung": "rueckenwind",
+   "grund": "Deutlich billigeres Öl dämpft Inflationssorgen; Dollar ruhig."
+  },
+  {
+   "name": "Trend",
+   "wert": "Dow 51.297 über 21T (51.070) und 200T (50.807), unter 50T (51.503); großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Großer Trend Bear passt nicht zur Long-Richtung."
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 24.11.: S&P lev netto −232K, 10J lev netto −2,57 Mio.",
+   "wirkung": "neutral",
+   "grund": "Keine neue Extremlage."
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "WSJ: OpenAI-Umsatz ~20 % unter internem Ziel; NVDA −6,6 %",
+   "wirkung": "gegenwind",
+   "grund": "KI-Abverkauf trifft NVDA, MSFT; im Dow aber nur begrenzt gewichtet."
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Markt preist Fed zu aggressiv; Risk-off kann Payrolls überlagern",
+   "wirkung": "neutral",
+   "grund": "Gemischt: Zinsentlastung gegen Risikoscheu."
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "keine großen Termine, Fed-Schweigephase, Fed-Entscheid erst 09.12.",
+   "wirkung": "neutral",
+   "grund": "Kein Ereignisrisiko bis Schluss."
+  }
+ ],
+ "vola_pct": 10.64,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 51297,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 51297,
+  "zeit": 1796394761,
+  "zeit_iso": "2026-12-04T14:32:41+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 51156.8711,
+  "hoch": 51245.97,
+  "tief": 50736.04,
+  "tag": "2026-12-03"
+ },
+ "sigma_punkte": 343,
+ "spanne": [
+  50954,
+  51640
+ ],
+ "ergebnis": null
+}
