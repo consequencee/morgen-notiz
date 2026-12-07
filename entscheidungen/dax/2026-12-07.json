@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-07",
+ "richtung": "short",
+ "score": 4,
+ "grund": "Der späte Wall-Street-Rutsch vom Freitag (Nasdaq 100 −2,59 %), der Einbruch der deutschen Auftragseingänge (−3,1 % statt +0,9 %) und festeres Öl überwiegen; DAX über allen Schnitten und fallende Renditen halten die Überzeugung niedrig.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "Fr: S&P 500 −1,47 %, Nasdaq 100 −2,59 %, Dow −0,77 %; Futures S&P −0,13 %, Nasdaq −0,42 %",
+   "wirkung": "gegenwind",
+   "grund": "KI-Ausverkauf nach Xetra-Schluss, DAX holt das heute nach"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.797 (−0,46 %), Eröffnung n/v",
+   "wirkung": "gegenwind",
+   "grund": "Schwacher Start, Lücke nach unten"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei −0,54 %, Shanghai −0,50 %, CSI 300 −0,29 %, Hang Seng +0,42 %",
+   "wirkung": "neutral",
+   "grund": "Leicht schwächer, kein neuer Schock"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "Auftragseingang Okt. −3,1 % vs. Prognose +0,9 %; US-Payrolls −6 Tsd. vs. 92 Tsd.",
+   "wirkung": "gegenwind",
+   "grund": "Deutliche negative Überraschung bei der deutschen Industrie"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 09.12.: 100 % für +25 Bp.; EZB 17.12. Erhöhung weitgehend eingepreist",
+   "wirkung": "gegenwind",
+   "grund": "Zinserhöhungen in schwächelnde Konjunktur"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,22 % (−1 Bp.), US 10J 5,02 % (±0, Fr −5 Bp.)",
+   "wirkung": "rueckenwind",
+   "grund": "Renditen geben nach dem schwachen Arbeitsmarkt nach"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG +0,03 %, LQD +0,26 %",
+   "wirkung": "neutral",
+   "grund": "Kein Kreditstress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 92,90 USD (+1,39 %), EUR/USD 1,0835 (+0,21 %)",
+   "wirkung": "gegenwind",
+   "grund": "Teureres Öl, etwas festerer Euro"
+  },
+  {
+   "name": "Trend",
+   "wert": "Über 21-T (25.783), 50-T (25.603), 200-T (25.018); großer Trend Bear seit 17.11., dreht bei Schluss über 25.735",
+   "wirkung": "neutral",
+   "grund": "Kurzfristig intakt, großer Trend Bear aber knapp vor dem Wechsel"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 01.12.: S&P Hebel-Fonds −248.360 (−15.923), Asset-Manager +931.356",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Airbus Nov.-Auslieferungen 82–90 (Ziel-Endspurt), Tech-Werte im KI-Sog",
+   "wirkung": "gegenwind",
+   "grund": "Infineon/SAP dürften Nvidia-Minus nachvollziehen (eigene Einschätzung)"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING FX Daily: Dollar-Aufwärtsrisiko vor der Fed, Tech-Turbulenzen als Hauptrisiko",
+   "wirkung": "gegenwind",
+   "grund": "Risikoscheu als Kernrisiko genannt"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "10:30 Sentix, 11:00 Eurozone-BIP, BoE-Reden; Fed erst Mittwoch",
+   "wirkung": "neutral",
+   "grund": "Kein großes Ereignis im Fenster"
+  }
+ ],
+ "vola_pct": 12.72,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-04, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25797,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25797,
+  "zeit": 1796630595,
+  "zeit_iso": "2026-12-07T08:03:15.512000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.994,
+ "vortag": {
+  "schluss": 25917.0508,
+  "hoch": 25996.25,
+  "tief": 25683.29,
+  "tag": "2026-12-04"
+ },
+ "sigma_punkte": 206,
+ "spanne": [
+  25591,
+  26003
+ ],
+ "ergebnis": null
+}
