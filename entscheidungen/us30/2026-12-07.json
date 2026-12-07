@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-07",
+ "richtung": "short",
+ "score": 3,
+ "grund": "Der Dow hält sich dank Umschichtung noch im Plus, doch der Nvidia-Absturz, steigende Volatilität, der Bear-Trend und die erwartete Fed-Erhöhung am Mittwoch sprechen bis zum Schluss knapp für Abgaben.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 50.809 (+0,09 %), jetzt 50.821, Hoch/Tief 50.837/50.764",
+   "wirkung": "neutral",
+   "grund": "Kaum Bewegung, enge Spanne"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +89 Pkt.; CAT −112, NVDA −63, IBM +49",
+   "wirkung": "rueckenwind",
+   "grund": "Breite Gewinne bei Software, Zahlungsdiensten, Versicherern"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Kalender n/v, keine großen Daten",
+   "wirkung": "neutral",
+   "grund": "Kein Impuls"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX −0,39 %, Euro Stoxx −0,17 %, Nikkei −0,54 %",
+   "wirkung": "gegenwind",
+   "grund": "Leicht schwache Vorgaben"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "103 % für +25 Bp. am 9.12., Januar 69 %",
+   "wirkung": "gegenwind",
+   "grund": "Straffung eingepreist, Dot Plot kann mehr signalisieren"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,80 %, 10J 5,01 % (−1 Bp.)",
+   "wirkung": "neutral",
+   "grund": "10J über 5 %, kaum verändert"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,01 %, LQD ±0,00 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 83,43 (+0,34 %), Brent 92,19, EUR/USD 1,0870 (+0,52 %)",
+   "wirkung": "neutral",
+   "grund": "Schwächerer Dollar hilft, Öl leicht höher"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21T (50.947) und 50T (51.492), knapp über 200T (50.813); Bear seit 28.10.",
+   "wirkung": "rueckenwind",
+   "grund": "Bear-Trend passt zu Short"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 1.12.: Hedgefonds S&P netto −248.360",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Nvidia −7,4 %: Prüfung zu Huang, verschobener Quartalsbericht",
+   "wirkung": "rueckenwind",
+   "grund": "KI-Abverkauf belastet die Stimmung, VIX 22,6"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Fed erhöht am Mittwoch, Aktienvolatilität Hauptrisiko",
+   "wirkung": "neutral",
+   "grund": "Fed-Risiko vor allem für Mittwoch"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "keine großen Termine; Fed-Entscheid 9.12., Huang-Anhörung 8.12.",
+   "wirkung": "neutral",
+   "grund": "Fenster frei, Risiko liegt danach"
+  }
+ ],
+ "vola_pct": 17.14,
+ "vola_quelle": "VXD 2026-12-04T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 50821,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50821,
+  "zeit": 1796653965,
+  "zeit_iso": "2026-12-07T14:32:45+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 50760.7891,
+  "hoch": 51372.54,
+  "tief": 50641.45,
+  "tag": "2026-12-04"
+ },
+ "sigma_punkte": 547,
+ "spanne": [
+  50274,
+  51368
+ ],
+ "ergebnis": null
+}
