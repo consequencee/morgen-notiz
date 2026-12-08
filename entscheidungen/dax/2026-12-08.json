@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-08",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Erholung der US-Futures, feste Asien-Börsen und intakter Aufwärtstrend überwiegen die schwache Industrieproduktion.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 -1,02 %, Nasdaq 100 -1,64 %; Futures S&P +0,37 %, Nasdaq +0,75 %",
+   "wirkung": "rueckenwind",
+   "grund": "Futures erholen sich nach dem Tech-Minus vom Montag"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.916 (+0,45 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Lücke nach oben, Eröffnung noch n/v"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +0,65 %, Shanghai +1,08 %, CSI 300 +0,49 %, Hang Seng +0,99 %",
+   "wirkung": "rueckenwind",
+   "grund": "Breit fester"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "Industrieproduktion Okt -2,8 % vs. -0,1 %",
+   "wirkung": "gegenwind",
+   "grund": "Deutliche Enttäuschung, Autoproduktion -12,3 %"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 09.12. 101 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "Zinserhöhung morgen, Vorsicht vor dem Termin"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,21 % (-1 Bp.), US 10J 5,01 % (+1 Bp.)",
+   "wirkung": "neutral",
+   "grund": "Kaum Bewegung"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG -0,25 %, LQD -0,03 %",
+   "wirkung": "neutral",
+   "grund": "Leicht schwächer, kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 90,53 (+0,71 %), EUR/USD 1,0867 (+0,42 %)",
+   "wirkung": "gegenwind",
+   "grund": "Teureres Öl und festerer Euro"
+  },
+  {
+   "name": "Trend",
+   "wert": "Über 21/50/200-Tage-Schnitt; großer Trend Bull seit 07.12.",
+   "wirkung": "rueckenwind",
+   "grund": "Passt zur Richtung Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 01.12. keine Extreme",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Keine großen Meldungen der Schwergewichte",
+   "wirkung": "neutral",
+   "grund": "Chipwerte dürften Nasdaq-Futures folgen"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Fed-Erhöhung eingepreist, Dot-Plot nur eine weitere 2027",
+   "wirkung": "rueckenwind",
+   "grund": "Begrenzter Falken-Schock"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "14:30 US-Produktivität/Lohnstückkosten/Handelsbilanz",
+   "wirkung": "neutral",
+   "grund": "Kein großes Ereignis heute, Fed erst morgen"
+  }
+ ],
+ "vola_pct": 12.59,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-07, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25916,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25916,
+  "zeit": 1796717030,
+  "zeit_iso": "2026-12-08T08:03:50.705000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.992,
+ "vortag": {
+  "schluss": 25799.3594,
+  "hoch": 25936.01,
+  "tief": 25781.76,
+  "tag": "2026-12-07"
+ },
+ "sigma_punkte": 205,
+ "spanne": [
+  25711,
+  26121
+ ],
+ "ergebnis": null
+}
