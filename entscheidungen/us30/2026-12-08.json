@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-08",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Fester Start mit breiter Unterstützung durch UnitedHealth und Microsoft, gute Produktivitätsdaten und freundliche Vorgaben überwiegen den Bear-Trend vor der voll eingepreisten Fed-Erhöhung.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Lücke +0,06 %, seit Eröffnung +0,25 %, am Tageshoch 50.577",
+   "wirkung": "rueckenwind",
+   "grund": "Stetiger Anstieg nach der Eröffnung"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +151 Pkt.; UNH +57, MSFT +50, CRM +23",
+   "wirkung": "rueckenwind",
+   "grund": "Breite Unterstützung der teuren Werte"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Produktivität 4,9 % vs. 3,6 %, Lohnstückkosten −2,0 % vs. −0,7 %, NFIB 95,2 vs. 98,0",
+   "wirkung": "rueckenwind",
+   "grund": "Geringer Lohnkostendruck dämpft Inflationssorgen"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "Euro Stoxx 50 +0,28 %, DAX −0,06 %, Nikkei +0,65 %, Shanghai +1,08 %, Hang Seng +0,90 %",
+   "wirkung": "rueckenwind",
+   "grund": "Freundliche Vorgaben"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "9.12.: 103 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "Straffung voll eingepreist, weitere 2027 erwartet"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,80 %, 10J 4,98 % (−2 Bp.)",
+   "wirkung": "rueckenwind",
+   "grund": "10J wieder knapp unter 5 %"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,09 %, LQD +0,23 % (FRED n/v)",
+   "wirkung": "neutral",
+   "grund": "Kein Stress erkennbar"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 81,65, Brent 90,04, EUR/USD 1,0865 (+0,40 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Schwächerer Dollar, Öl ruhig"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21-, 50- und 200-Tage-Schnitt; großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Trend passt nicht zu Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 1.12.: Hedgefonds S&P netto −248.360",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "keine großen Meldungen zu Dow-Werten; Nvidia/Tesla-Belastung vom Montag",
+   "wirkung": "neutral",
+   "grund": "Kein klarer Impuls"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Erhöhung voll eingepreist, Dot Plot entscheidet",
+   "wirkung": "neutral",
+   "grund": "Kein neuer Impuls vor Mittwoch"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "19:00 Auktion 10J-Treasury (39 Mrd. USD); Fed-Entscheid erst morgen",
+   "wirkung": "neutral",
+   "grund": "Auktion als kleines Risiko für Renditen"
+  }
+ ],
+ "vola_pct": 10.06,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 50573,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50573,
+  "zeit": 1796740355,
+  "zeit_iso": "2026-12-08T14:32:35+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 50420.6094,
+  "hoch": 50905.92,
+  "tief": 50322.21,
+  "tag": "2026-12-07"
+ },
+ "sigma_punkte": 319,
+ "spanne": [
+  50254,
+  50892
+ ],
+ "ergebnis": null
+}
