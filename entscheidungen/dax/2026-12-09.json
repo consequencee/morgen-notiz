@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-09",
+ "richtung": "short",
+ "score": 3,
+ "grund": "Aufschlag direkt unter 26.000 bei fallenden US-Futures, schwachem Asien und enttäuschenden Exportdaten vor der Fed – Gegenargument ist der Bull-Trend.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 +0,48 %, Nasdaq 100 +0,90 %; Futures S&P −0,44 %, Nasdaq −0,75 %",
+   "wirkung": "gegenwind",
+   "grund": "Gute Schlüsse sind eingepreist, die Futures drehen vor Fed und Broadcom ins Minus."
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.927 (+0,65 % zum Vortagesschluss), Eröffnung n/v",
+   "wirkung": "neutral",
+   "grund": "Starker Aufschlag, aber direkt unter 26.000; gestern wurde ein ähnlicher Aufschlag (+0,44 %) komplett abverkauft."
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei −1,10 %, Shanghai −0,12 %, CSI 300 −0,45 %, Hang Seng −0,60 %",
+   "wirkung": "gegenwind",
+   "grund": "Durchweg schwächer vor der Fed."
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "Exporte Okt. −2,1 % (Prognose −0,1 %), Handelsbilanz 11,9 Mrd. (Prognose 16,7 Mrd.)",
+   "wirkung": "gegenwind",
+   "grund": "Klar schwächer als erwartet, niedrigster Überschuss seit 2022."
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed heute 20:00: 101 % für +25 Bp.; Januar 69 % für weitere Erhöhung",
+   "wirkung": "neutral",
+   "grund": "Erhöhung voll eingepreist, Entscheid erst nach Xetra-Schluss."
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,17 % (−1 Bp.), US 10J 4,99 % (−2 Bp.)",
+   "wirkung": "rueckenwind",
+   "grund": "Leicht fallende Renditen."
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG +0,07 %, LQD +0,02 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress erkennbar."
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 88,56 USD (−2,41 %), EUR/USD 1,0865 (−0,06 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Deutlich billigeres Öl entlastet."
+  },
+  {
+   "name": "Trend",
+   "wert": "DAX über 21-, 50- und 200-Tage-Schnitt; großer Trend Bull seit 07.12.",
+   "wirkung": "gegenwind",
+   "grund": "Trend spricht gegen Short, Bull-Signal aber knapp (dreht unter 25.728)."
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 01.12.: Leveraged S&P netto −248.360 (−15.923)",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme."
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "VW senkt erneut Umsatzprognose, Autowerte schwach; Munich Re nach Cyberangriff",
+   "wirkung": "gegenwind",
+   "grund": "Kein Schwergewicht mit positivem Impuls."
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Fed-Erhöhung eingepreist, Dot Plot mit einer weiteren Erhöhung 2027; deutsche Wirtschaft stagniert",
+   "wirkung": "neutral",
+   "grund": "Kein Aktienimpuls."
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "Lagarde 10:10, Lane 13:55, US-Hausverkäufe 16:00; Fed 20:00 nach Schluss",
+   "wirkung": "gegenwind",
+   "grund": "Zurückhaltung vor der Fed dürfte Ausbrüche über 26.000 bremsen."
+  }
+ ],
+ "vola_pct": 12.92,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-08, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25927,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25927,
+  "zeit": 1796803520,
+  "zeit_iso": "2026-12-09T08:05:20.872000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.99,
+ "vortag": {
+  "schluss": 25758.9902,
+  "hoch": 25984.54,
+  "tief": 25683.14,
+  "tag": "2026-12-08"
+ },
+ "sigma_punkte": 210,
+ "spanne": [
+  25717,
+  26137
+ ],
+ "ergebnis": null
+}
