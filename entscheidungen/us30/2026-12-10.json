@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-10",
+ "richtung": "short",
+ "score": 5,
+ "grund": "Nach der Fed-Erhöhung steigen die Renditen weiter, Caterpillar zieht den Dow mit −155 Punkten nach unten und Europa ist schwach; der Bear-Trend passt dazu.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Lücke −0,84 %, seit Eröffnung −0,03 %",
+   "wirkung": "gegenwind",
+   "grund": "Schwacher Start ohne Erholung, Tief 50.095"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe −433 Pkt., Caterpillar −155",
+   "wirkung": "gegenwind",
+   "grund": "Breiter Rückgang, Industrie und Finanzen vorn"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "CPI 3,7 % (Prognose 3,7 %), Kern 2,9 % (2,9 %), Erstanträge 193K (192K)",
+   "wirkung": "neutral",
+   "grund": "Keine Überraschung"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX −0,77 %, Euro Stoxx −0,68 %, Nikkei +0,77 %",
+   "wirkung": "gegenwind",
+   "grund": "Europa schwach, Asien gemischt"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed gestern +25 Bp. auf 4,00–4,25 %, Januar impl. 4,33 %",
+   "wirkung": "gegenwind",
+   "grund": "Dot Plot 4,6 % Ende 2027, weitere Erhöhung im Januar eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,84 % (+6 Bp.), 10J 4,98 % (+4 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "Steigende Renditen nach der Fed"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,01 %, LQD −0,11 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 82,84 (+1,0 %), Brent 90,55 (+0,95 %), EUR/USD 1,0834 (−0,29 %)",
+   "wirkung": "gegenwind",
+   "grund": "Öl fester, Dollar stärker"
+  },
+  {
+   "name": "Trend",
+   "wert": "Unter 21-, 50-, 200-Tage-Schnitt; Bear seit 28.10.",
+   "wirkung": "rueckenwind",
+   "grund": "Passt zu Short"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "Hedgefonds S&P netto −248.360 (−15.923)",
+   "wirkung": "neutral",
+   "grund": "Hohe Shortquote birgt Eindeckungsrisiko"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Caterpillar −4,4 %",
+   "wirkung": "gegenwind",
+   "grund": "Zollkosten und Abstufung belasten seit Montag"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: noch eine Fed-Erhöhung im Januar",
+   "wirkung": "neutral",
+   "grund": "ING erwartet weniger Straffung als eingepreist"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "US-Haushalt 20:00, Broadcom/Adobe nach Schluss",
+   "wirkung": "neutral",
+   "grund": "Kein großes Ereignis"
+  }
+ ],
+ "vola_pct": 15.81,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 50294,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50294,
+  "zeit": 1796913155,
+  "zeit_iso": "2026-12-10T14:32:35+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 50735.1719,
+  "hoch": 50979.72,
+  "tief": 50151.32,
+  "tag": "2026-12-09"
+ },
+ "sigma_punkte": 499,
+ "spanne": [
+  49795,
+  50793
+ ],
+ "ergebnis": null
+}
