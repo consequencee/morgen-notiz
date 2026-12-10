@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-10",
+ "richtung": "kein",
+ "score": null,
+ "grund": "US-Verbraucherpreise um 14:30 nach falkenhafter Fed; schwache US-Futures stehen gegen festes Asien und intakten Aufwärtstrend.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 +0,01 %, Nasdaq 100 +0,60 %; Futures S&P −0,53 %, Nasdaq −0,93 %",
+   "wirkung": "gegenwind",
+   "grund": "Futures geben nach falkenhafter Fed deutlich nach"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Kurs 25.926 (−0,19 %), Eröffnung n/v",
+   "wirkung": "gegenwind",
+   "grund": "Sprung über 26.000 gestern als Fehlversuch gewertet"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +0,77 %, Shanghai +0,49 %, CSI 300 +0,53 %, Hang Seng +0,08 %",
+   "wirkung": "rueckenwind",
+   "grund": "Tech-Börsen Japan/Korea fester"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "DE-Inflation final ausstehend (vorläufig 2,6 %)",
+   "wirkung": "neutral",
+   "grund": "keine neue Überraschung"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed +25 Bp. auf 4,00–4,25 %, Dots: zwei weitere Erhöhungen 2027",
+   "wirkung": "gegenwind",
+   "grund": "Warsh betont weitere Erhöhungen"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,17 % (−1 Bp.), US 10J 4,96 % (+2 Bp. live)",
+   "wirkung": "neutral",
+   "grund": "kaum Bewegung"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,17 %, LQD +0,42 %",
+   "wirkung": "rueckenwind",
+   "grund": "kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 87,94 (−1,96 %), EUR/USD 1,0868",
+   "wirkung": "rueckenwind",
+   "grund": "billigeres Öl"
+  },
+  {
+   "name": "Trend",
+   "wert": "über 21/50/200-Tage-Schnitt, großer Trend Bull seit 07.12.",
+   "wirkung": "rueckenwind",
+   "grund": "Aufwärtstrend intakt"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 01.12. keine Extreme",
+   "wirkung": "neutral",
+   "grund": "-"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Munich Re Ziel 2027 6,4 Mrd. über Konsens 6,2; Siemens kauft PSCAD",
+   "wirkung": "rueckenwind",
+   "grund": "leicht positiv"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Fed-Projektionen falkenhaft, Dollar stabil",
+   "wirkung": "neutral",
+   "grund": "kein Aktienimpuls"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "US-Verbraucherpreise 14:30",
+   "wirkung": "gegenwind",
+   "grund": "großes Ereignisrisiko"
+  }
+ ],
+ "vola_pct": 14.76,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-09, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25926,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25926,
+  "zeit": 1796889755,
+  "zeit_iso": "2026-12-10T08:02:35.674000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.995,
+ "vortag": {
+  "schluss": 25975.2598,
+  "hoch": 26072.25,
+  "tief": 25829.32,
+  "tag": "2026-12-09"
+ },
+ "sigma_punkte": 240,
+ "spanne": [
+  25686,
+  26166
+ ],
+ "ergebnis": null
+}
