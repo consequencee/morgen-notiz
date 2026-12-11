@@ -106,5 +106,16 @@
   25686,
   26166
  ],
- "ergebnis": null
+ "ergebnis": {
+  "einstieg": 25926,
+  "schluss": 25605.0508,
+  "bewegung_punkte": -321,
+  "eroeffnung": 25913.44,
+  "hoch": 25952.24,
+  "tief": 25594.77,
+  "in_spanne": false,
+  "ausgang": "kein Trade",
+  "punkte": 0,
+  "richtig": null
+ }
 }

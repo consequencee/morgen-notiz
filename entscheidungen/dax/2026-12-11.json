@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-11",
+ "richtung": "short",
+ "score": 4,
+ "grund": "Zinsangst und KI-Finanzierungssorgen ziehen weiter: US-Futures fallen nach dem 3-%-Einbruch an der Wall Street weiter, Asien bricht ein, der DAX fällt unter 21- und 50-Tage-Schnitt; die große Eröffnungslücke macht eine Gegenbewegung aber möglich.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 -2,91 %, Nasdaq 100 -3,25 %, Dow -3,13 %; Futures S&P -0,62 %, Nasdaq -0,99 %",
+   "wirkung": "gegenwind",
+   "grund": "Zinsangst und KI-Finanzierungssorgen, Futures fallen weiter"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.142 (-1,81 %)",
+   "wirkung": "gegenwind",
+   "grund": "Große Lücke nach unten, Eröffnung n/v"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei -3,76 %, Kospi/Taiex ca. -5 %, CSI 300 -0,68 %, Hang Seng -0,96 %",
+   "wirkung": "gegenwind",
+   "grund": "KI-lastige Börsen brechen ein"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "US-CPI 3,7 % wie erwartet, Kern 2,9 % wie erwartet",
+   "wirkung": "neutral",
+   "grund": "keine Überraschung"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed Januar implizit 4,32 %, EZB-Erhöhung nächste Woche erwartet",
+   "wirkung": "gegenwind",
+   "grund": "Zinsangst ist der Haupttreiber"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,12 % (-3 Bp.), US 10J 4,88 % (-5 Bp.)",
+   "wirkung": "rueckenwind",
+   "grund": "fallende Renditen entlasten"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG -0,51 %, LQD +0,09 %",
+   "wirkung": "gegenwind",
+   "grund": "Hochzins schwächer, KI-Finanzierungssorge"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 86,59 (-3,98 %), EUR/USD 1,0812 (-0,74 %)",
+   "wirkung": "neutral",
+   "grund": "billiges Öl gut, starker Dollar als Risikoscheu"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21T 25.690 und 50T 25.647, über 200T 25.032; großer Trend Bull, dreht unter 25.561",
+   "wirkung": "gegenwind",
+   "grund": "mit Kurs von jetzt wäre der große Trend Bear"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 01.12. S&P Hebel-Fonds -248.360",
+   "wirkung": "neutral",
+   "grund": "keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Siemens Energy, Infineon vorbörslich schwach",
+   "wirkung": "gegenwind",
+   "grund": "KI-Infrastruktur-Sorgen"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Dollar überkauft, aber kein Top; Bondrally erst bei klarer Inflationsabkühlung",
+   "wirkung": "neutral",
+   "grund": "kein Aktienimpuls"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "Fed Goolsbee/Barkin 15:40",
+   "wirkung": "neutral",
+   "grund": "kein großer Termin"
+  }
+ ],
+ "vola_pct": 15.67,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-10, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25142,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25142,
+  "zeit": 1796976289,
+  "zeit_iso": "2026-12-11T08:04:49.580000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.991,
+ "vortag": {
+  "schluss": 25605.0508,
+  "hoch": 25952.24,
+  "tief": 25594.77,
+  "tag": "2026-12-10"
+ },
+ "sigma_punkte": 247,
+ "spanne": [
+  24895,
+  25389
+ ],
+ "ergebnis": null
+}
