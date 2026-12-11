@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-11",
+ "richtung": "long",
+ "score": 3,
+ "grund": "Nach dem Einbruch von −3,1 % fallen die Renditen deutlich und der Dow erholt sich seit der Eröffnung; Gegenwind kommen von Europa/Asien, dem Bear-Trend und dem Fed-Pfad.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 48.969 (Lücke −0,37 %), jetzt 49.097 (+0,26 % seit Eröffnung)",
+   "wirkung": "rueckenwind",
+   "grund": "Nach dem −3,1 %-Tag kaufen Anleger von Beginn an; Hoch/Tief bisher 49.123/48.969."
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +22 Pkt.; Chevron −63, Sherwin-Williams +37, Travelers −29",
+   "wirkung": "neutral",
+   "grund": "Der Ölrutsch kostet über Chevron, sonst überwiegen leichte Gewinne."
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "keine US-Daten um 14:30",
+   "wirkung": "neutral",
+   "grund": "Erzeugerpreise erst am 15.12."
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX −1,67 %, Euro Stoxx 50 −1,58 %, Nikkei −3,76 %",
+   "wirkung": "gegenwind",
+   "grund": "Europa und Asien holen den US-Einbruch von gestern nach."
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Januar 72 % für +25 Bp., März 62 %",
+   "wirkung": "gegenwind",
+   "grund": "Weitere Erhöhung eingepreist."
+  },
+  {
+   "name": "Renditen",
+   "wert": "2J 4,72 % (−6 Bp.), 10J 4,88 % (−5 Bp.)",
+   "wirkung": "rueckenwind",
+   "grund": "Renditen fallen deutlich, Ölrutsch dämpft Inflationssorgen."
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,12 %, LQD +0,25 % (FRED n/v)",
+   "wirkung": "neutral",
+   "grund": "Kein Stress trotz Ausverkauf."
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 77,14 (−5,8 %), Brent 83,06 (−7,9 %), EUR/USD 1,0808 (−0,77 %)",
+   "wirkung": "neutral",
+   "grund": "Billigeres Öl hilft bei Inflation, belastet aber Chevron; Dollar fester."
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21/50/200-Tage-Schnitt; großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Bear passt nicht zur Richtung Long."
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 1.12.: Hedgefonds S&P-Future netto −248.360",
+   "wirkung": "rueckenwind",
+   "grund": "Hohe Short-Positionen begünstigen Eindeckung nach dem Einbruch."
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Chevron −4,9 % wegen Öl; keine Zahlen von Dow-Werten",
+   "wirkung": "neutral",
+   "grund": "Keine großen eigenen Meldungen."
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Fed zu falkenhaft, Märkte preisen zu viele Erhöhungen ein",
+   "wirkung": "rueckenwind",
+   "grund": "Spricht für fallende Renditen."
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "Fed-Reden Goolsbee, Barkin (15:40), Cook, Waller (20:00)",
+   "wirkung": "neutral",
+   "grund": "Kein großes Ereignis, Reden können aber bewegen."
+  }
+ ],
+ "vola_pct": 16.67,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 49097,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 49097,
+  "zeit": 1796999556,
+  "zeit_iso": "2026-12-11T14:32:36+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 49148.5898,
+  "hoch": 50480.35,
+  "tief": 49106.27,
+  "tag": "2026-12-10"
+ },
+ "sigma_punkte": 514,
+ "spanne": [
+  48583,
+  49611
+ ],
+ "ergebnis": null
+}
