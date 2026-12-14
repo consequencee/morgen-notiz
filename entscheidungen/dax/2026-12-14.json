@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-14",
+ "richtung": "long",
+ "score": 4,
+ "grund": "US-Tech-Erholung, steigende US-Futures, freundliches Asien und fallender Ölpreis sprechen für eine Fortsetzung der Gegenbewegung; großer Trend Bear und Zinsangst vor der EZB bremsen.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "Nasdaq 100 +1,28 %, S&P 500 +0,28 %, Dow -0,31 % (Fr.); Futures S&P +0,72 %, Nasdaq +0,61 %",
+   "wirkung": "rueckenwind",
+   "grund": "Tech-Erholung am Freitag, Futures legen weiter zu"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Kurs 25.363 (+0,19 %), Eröffnung n/v",
+   "wirkung": "rueckenwind",
+   "grund": "kleines Plus, Freitagstief 24.891 deutlich zurückerobert"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +1,94 %, Hang Seng +0,44 %, CSI 300 +0,21 %, Shanghai +0,10 %",
+   "wirkung": "rueckenwind",
+   "grund": "freundliches Asien folgt der Nasdaq-Erholung"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "keine relevanten Daten seit Freitag, US-Überraschungen n/v",
+   "wirkung": "neutral",
+   "grund": "kein Impuls"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 82 % für +25 Bp.; EZB-Erhöhung am Do. erwartet",
+   "wirkung": "gegenwind",
+   "grund": "Zinsangst bleibt Grundthema"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,12 % (unv.), US 10J 4,90 % (+2 Bp.)",
+   "wirkung": "neutral",
+   "grund": "stabil"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG +0,22 %, LQD +0,04 %",
+   "wirkung": "rueckenwind",
+   "grund": "Hochzins erholt"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 83,66 (-1,31 %), EUR/USD 1,0770 (+0,08 %)",
+   "wirkung": "rueckenwind",
+   "grund": "fallender Ölpreis entlastet"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21T (25.620) und 50T (25.649), über 200T (25.039); großer Trend Bear seit 11.12.",
+   "wirkung": "gegenwind",
+   "grund": "Trend gegen Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 08.12.: Hebel-Fonds S&P -228.878 (+19.482)",
+   "wirkung": "neutral",
+   "grund": "keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "BMW Barclays Overweight, Eon UBS Neutral",
+   "wirkung": "neutral",
+   "grund": "gemischt, keine Schwergewicht-Nachricht"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Fed falkenhaft, Europa muss nicht folgen",
+   "wirkung": "neutral",
+   "grund": "kein Aktienimpuls"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "Ifo-Prognose 10:30, China-Kredite 13:00, G20",
+   "wirkung": "neutral",
+   "grund": "kein großer Termin"
+  }
+ ],
+ "vola_pct": 18.13,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-11, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25363,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25363,
+  "zeit": 1797235526,
+  "zeit_iso": "2026-12-14T08:05:26.469000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.989,
+ "vortag": {
+  "schluss": 25315.5996,
+  "hoch": 25317.92,
+  "tief": 24890.77,
+  "tag": "2026-12-11"
+ },
+ "sigma_punkte": 288,
+ "spanne": [
+  25075,
+  25651
+ ],
+ "ergebnis": null
+}
