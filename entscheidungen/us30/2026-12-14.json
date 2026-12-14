@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-14",
+ "richtung": "long",
+ "score": 3,
+ "grund": "Breite Erholung bei S&P 500, Nasdaq, Europa und Asien sowie Short-Positionierung der Hedgefonds überwiegen knapp die Boeing-Last, den Bear-Trend und die falkenhafte Fed.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 49.019 (+0,05 %), jetzt 48.948 (−0,14 % seit Eröffnung)",
+   "wirkung": "gegenwind",
+   "grund": "Dow gibt nach der Eröffnung nach, Hoch 49.115"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe −53 Pkt., Boeing −59",
+   "wirkung": "gegenwind",
+   "grund": "Boeing allein kostet mehr als die Summe"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "keine Daten um 14:30",
+   "wirkung": "neutral",
+   "grund": "kein Impuls"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,43 %, Euro Stoxx +0,36 %, Nikkei +1,94 %",
+   "wirkung": "rueckenwind",
+   "grund": "Erholung nach dem Ausverkauf"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "84 % für +25 Bp. am 27.01.",
+   "wirkung": "gegenwind",
+   "grund": "Fed bleibt auf Erhöhungskurs"
+  },
+  {
+   "name": "Renditen",
+   "wert": "2J 4,75 %, 10J 4,87 %",
+   "wirkung": "neutral",
+   "grund": "kaum Veränderung"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,06 %, LQD +0,25 %",
+   "wirkung": "neutral",
+   "grund": "kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 77,58, Brent 85,12, EUR/USD 1,0762",
+   "wirkung": "neutral",
+   "grund": "stabil nach Ölrutsch"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21/50/200-Tage, Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Trend gegen Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "Hedgefonds S&P-Future −228.878",
+   "wirkung": "rueckenwind",
+   "grund": "Eindeckungspotenzial"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Boeing 777X-Rückschlag, BMO stuft Sherwin-Williams ab",
+   "wirkung": "gegenwind",
+   "grund": "belastet zwei Indexwerte"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Öl und Gas 2027 billiger",
+   "wirkung": "rueckenwind",
+   "grund": "dämpft Inflationssorgen"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "T-Bill-Auktion 17:30, Oracle nach Schluss",
+   "wirkung": "neutral",
+   "grund": "kein großes Ereignis im Fenster"
+  }
+ ],
+ "vola_pct": 12.21,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 48948,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 48948,
+  "zeit": 1797258768,
+  "zeit_iso": "2026-12-14T14:32:48+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 48993.8789,
+  "hoch": 49501.76,
+  "tief": 48968.95,
+  "tag": "2026-12-11"
+ },
+ "sigma_punkte": 375,
+ "spanne": [
+  48573,
+  49323
+ ],
+ "ergebnis": null
+}
