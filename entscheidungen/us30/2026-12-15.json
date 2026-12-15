@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-15",
+ "richtung": "short",
+ "score": 3,
+ "grund": "Der Dow gibt die Eröffnungsgewinne ab, großer Trend Bear, Fed-Erhöhung im Januar zu 86 % eingepreist und Europa schwach; Tech-Erholung nach Oracle und Caterpillar halten dagegen.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 48.584 (+0,17 %), jetzt 48.553 (−0,07 % seit Eröffnung), am Tagestief",
+   "wirkung": "gegenwind",
+   "grund": "Kleine Lücke nach oben wird sofort abverkauft."
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +59 Pkt.; CAT +63, GS +29, IBM −28",
+   "wirkung": "rueckenwind",
+   "grund": "Caterpillar trägt den Index fast allein."
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Kern-PPI m/m 0,4 % vs. 0,2 %; Kern-PPI J/J 4,9 % vs. 5,1 %; Empire State 15,9 vs. 10,4",
+   "wirkung": "neutral",
+   "grund": "Gemischt: Monatsrate heiß, Jahresrate kühler, Industrie stark."
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX −0,81 %, Euro Stoxx 50 −0,97 %, Nikkei −0,83 %, Hang Seng −0,92 %",
+   "wirkung": "gegenwind",
+   "grund": "Breit schwache Vorgaben, ZEW enttäuscht."
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 86 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "Weitere Erhöhung fast sicher eingepreist."
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,74 % (+2 Bp.), 10J 4,87 % (+1 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "Hohes Niveau, leicht steigend."
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,04 %, LQD −0,08 % (FRED n/v)",
+   "wirkung": "neutral",
+   "grund": "Kein Stresssignal."
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 76,58 (−1,2 %), Brent 82,39 (−2,8 %), EUR/USD 1,0752 (−0,3 %)",
+   "wirkung": "neutral",
+   "grund": "Ölrückgang entlastet Inflation, starker Dollar belastet Exporteure."
+  },
+  {
+   "name": "Trend",
+   "wert": "Dow unter 21T (50.295), 50T (51.309), 200T (50.828); großer Trend Bear seit 28.10.",
+   "wirkung": "rueckenwind",
+   "grund": "Trend passt zur Short-Richtung."
+  },
+  {
+   "name": "Positionierung",
+   "wert": "S&P-Future Leveraged netto −228.878 (+19.482)",
+   "wirkung": "neutral",
+   "grund": "Spekulanten verkürzen Shorts leicht."
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Oracle-Zahlen hellen Tech-Stimmung auf; MSFT +1,0 %, AMZN +1,5 %",
+   "wirkung": "rueckenwind",
+   "grund": "Tech-Erholung stützt auch Dow-Techwerte."
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: unerbittliche Dollarstärke, Fed stützt Vermögenspreise nicht mehr",
+   "wirkung": "gegenwind",
+   "grund": "Risikoaversion und straffe Fed."
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "Bowman 16:00, Williams 19:15",
+   "wirkung": "neutral",
+   "grund": "Fed-Reden, kein Zinsentscheid."
+  }
+ ],
+ "vola_pct": 14.87,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 48553,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 48553,
+  "zeit": 1797345167,
+  "zeit_iso": "2026-12-15T14:32:47+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 48499.5508,
+  "hoch": 49144.18,
+  "tief": 48495.06,
+  "tag": "2026-12-14"
+ },
+ "sigma_punkte": 453,
+ "spanne": [
+  48100,
+  49006
+ ],
+ "ergebnis": null
+}
