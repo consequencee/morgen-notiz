@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-15",
+ "richtung": "short",
+ "score": 3,
+ "grund": "Schwache Vorgaben aus Wall Street und Asien, weiche China-Daten, Bear-Trend und Zinsangst vor der EZB überwiegen die Oracle-Erholung der US-Futures.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 −1,15 %, Nasdaq 100 −1,37 %; Futures nach Oracle +0,3 bis +0,8 %",
+   "wirkung": "neutral",
+   "grund": "Schwacher Schluss, aber Futures erholt"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "25.339 (−0,07 %)",
+   "wirkung": "neutral",
+   "grund": "Kaum Lücke, Eröffnung n/v"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei −0,83 %, Hang Seng −0,84 %, CSI 300 −0,17 %",
+   "wirkung": "gegenwind",
+   "grund": "Durchweg schwächer, China-Daten November weich"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "Großhandelspreise −0,4 % vs. +0,5 %; UK-Arbeitsmarkt schwächer",
+   "wirkung": "neutral",
+   "grund": "Weniger Preisdruck, kein Aktienimpuls"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 82 % für +25 Bp.; EZB Do.",
+   "wirkung": "gegenwind",
+   "grund": "Straffung eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,10 %, US 10J 4,87 %",
+   "wirkung": "rueckenwind",
+   "grund": "US 10J 14 Bp. unter Vorwoche"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,03 %, LQD +0,20 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 84,98 (+0,24 %), EUR/USD 1,0741 (−0,41 %)",
+   "wirkung": "neutral",
+   "grund": "Schwacher Euro hilft Exporteuren wenig"
+  },
+  {
+   "name": "Trend",
+   "wert": "Unter 21-/50-Tage-Schnitt, Bear seit 11.12.",
+   "wirkung": "rueckenwind",
+   "grund": "Passt zur Short-Richtung"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 08.12. ohne Extreme",
+   "wirkung": "neutral",
+   "grund": "keine"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "MTU abgestuft, SAP ohne Oracle-Schub, Siemens Energy schwächer",
+   "wirkung": "gegenwind",
+   "grund": "Schwergewichte ohne Rückenwind"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Dollarstärke, schwächere Risikostimmung",
+   "wirkung": "gegenwind",
+   "grund": "Risk-off-Umfeld"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "ZEW 11:00, US-Erzeugerpreise 14:30",
+   "wirkung": "neutral",
+   "grund": "Mittleres Ereignisrisiko"
+  }
+ ],
+ "vola_pct": 15.08,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-14, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25339,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25339,
+  "zeit": 1797321918,
+  "zeit_iso": "2026-12-15T08:05:18.959000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.99,
+ "vortag": {
+  "schluss": 25358.3203,
+  "hoch": 25470.7,
+  "tief": 25274.05,
+  "tag": "2026-12-14"
+ },
+ "sigma_punkte": 239,
+ "spanne": [
+  25100,
+  25578
+ ],
+ "ergebnis": null
+}
