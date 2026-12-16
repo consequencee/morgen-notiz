@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-16",
+ "richtung": "short",
+ "score": 3,
+ "grund": "Schwache US-Vorgaben, Zinssorgen vor der EZB und der Bear-Trend überwiegen die Erholung der US-Futures und sinkende Renditen.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 -1,31 %, Dow -1,62 %, Nasdaq 100 -0,86 %; Futures laut Berichten +0,6 % / +0,9 %",
+   "wirkung": "gegenwind",
+   "grund": "Dow auf tiefstem Stand seit Mitte April, KI- und Zinssorgen; Futures erholen sich nur teilweise"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "25.031 (-0,54 % zum Schluss 25.166)",
+   "wirkung": "gegenwind",
+   "grund": "Schwächerer Start direkt an der 25.000er-Marke und der 200-Tage-Linie"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei -0,28 %, Hang Seng -0,86 %, Shanghai -0,15 %, CSI 300 +0,10 %",
+   "wirkung": "gegenwind",
+   "grund": "Überwiegend leicht schwächer, kein Impuls"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "US-Kern-PPI +0,4 % vs. +0,2 %; UK-CPI 3,6 % vs. 3,7 %",
+   "wirkung": "neutral",
+   "grund": "Heiße US-Kernpreise gegen weichere UK-Inflation"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 82 % für +25 Bp.; EZB entscheidet morgen",
+   "wirkung": "gegenwind",
+   "grund": "Straffungserwartung bei Fed und EZB belastet"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,11 %, US 10J 4,84 % (Woche -17 Bp.)",
+   "wirkung": "rueckenwind",
+   "grund": "Renditen sinken gegenüber der Vorwoche"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG -0,04 %, LQD +0,07 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 82,45 USD (-0,87 %), EUR/USD 1,0743",
+   "wirkung": "rueckenwind",
+   "grund": "Fallender Ölpreis entlastet"
+  },
+  {
+   "name": "Trend",
+   "wert": "Unter 21-/50-Tage-Schnitt, an der 200-Tage-Linie 25.045; großer Trend Bear seit 11.12.",
+   "wirkung": "rueckenwind",
+   "grund": "Bear-Trend passt zur Richtung Short"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 08.12.: keine Extreme",
+   "wirkung": "neutral",
+   "grund": "Kein Signal"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Keine wesentlichen Meldungen zu Schwergewichten",
+   "wirkung": "neutral",
+   "grund": "Bewegung kommt aus dem Gesamtmarkt"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: EZB sollte wegen Euroschwäche falkenhaft bleiben",
+   "wirkung": "neutral",
+   "grund": "Zinsen/Devisen, kein Aktiensignal"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "Einkaufsmanager 9:30/10:00, US-Einzelhandel 14:30",
+   "wirkung": "neutral",
+   "grund": "Mittleres Ereignisrisiko, EZB erst morgen"
+  }
+ ],
+ "vola_pct": 19.04,
+ "vola_quelle": "VDAX 2026-12-15T16:30:00.000+00:00, onvista.de (VDAX, berechnet 9:15–17:30 Uhr)",
+ "referenz": 25031,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25031,
+  "zeit": 1797408295,
+  "zeit_iso": "2026-12-16T08:04:55.528000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.99,
+ "vortag": {
+  "schluss": 25358.3203,
+  "hoch": 25470.7,
+  "tief": 25274.05,
+  "tag": "2026-12-14"
+ },
+ "sigma_punkte": 299,
+ "spanne": [
+  24732,
+  25330
+ ],
+ "ergebnis": null
+}
