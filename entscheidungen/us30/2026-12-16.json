@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-16",
+ "richtung": "short",
+ "score": 4,
+ "grund": "Dow verliert trotz Tech-Erholung schon kurz nach Eröffnung, Schwergewichte (UnitedHealth) belasten, Renditen und Öl steigen, großer Trend Bear.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 47.768 (+0,11 %), jetzt 47.556 (−0,44 % seit Eröffnung)",
+   "wirkung": "gegenwind",
+   "grund": "Kleine Lücke nach oben sofort abverkauft, Kurs am Tagestief"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe −150 Pkt.; CAT +109, UNH −74",
+   "wirkung": "gegenwind",
+   "grund": "Breite Schwäche außer Caterpillar"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Einzelhandel 0,0 % vs 0,0 %, Kontrollgruppe 0,7 % vs 0,4 %, Industrieproduktion −0,1 % vs 0,1 %",
+   "wirkung": "neutral",
+   "grund": "Gemischt: starker Konsum, schwache Industrie"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX −0,66 %, Euro Stoxx 50 −0,53 %, Hang Seng −0,77 %",
+   "wirkung": "gegenwind",
+   "grund": "Schwache Einkaufsmanagerindizes in Europa"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "82 % für +25 Bp. am 27.01.",
+   "wirkung": "gegenwind",
+   "grund": "Weitere Erhöhung fast eingepreist, leicht weniger als gestern"
+  },
+  {
+   "name": "Renditen",
+   "wert": "2J 4,69 % (+2 Bp.), 10J 4,87 % (+3 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "Steigend auf hohem Niveau"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,09 %, LQD −0,25 %",
+   "wirkung": "neutral",
+   "grund": "Leicht schwächer, kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 77,99 (+2,51 %), EUR/USD 1,0711 (−0,30 %)",
+   "wirkung": "gegenwind",
+   "grund": "Teureres Öl und starker Dollar"
+  },
+  {
+   "name": "Trend",
+   "wert": "Unter 21/50/200-Tage-Schnitt, Bear seit 28.10.",
+   "wirkung": "rueckenwind",
+   "grund": "Passt zur Short-Richtung"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "S&P lev netto −228.878",
+   "wirkung": "neutral",
+   "grund": "Short-Polster, kein Extrem"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "UNH gemischter Ausblick 2027, CAT fester, Nvidia +3,6 %",
+   "wirkung": "neutral",
+   "grund": "Gemischt"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Dollar-Rally nicht vorbei, Fed-Erhöhung im Januar erwartet",
+   "wirkung": "neutral",
+   "grund": "Leicht negative Dollar-Tendenz bis Jahresende"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "PMI 15:45, NAHB 16:00, EIA 16:30, Micron nachbörslich",
+   "wirkung": "neutral",
+   "grund": "Kein Zinsentscheid"
+  }
+ ],
+ "vola_pct": 14.11,
+ "vola_quelle": "S&P-500-Tagesoption (SPY), auf den Dow umgerechnet , Nasdaq option chain (CBOE didn't answer, so no IV or delta); als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 47556,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 47556,
+  "zeit": 1797431552,
+  "zeit_iso": "2026-12-16T14:32:32+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.994,
+ "vortag": {
+  "schluss": 47713.5117,
+  "hoch": 48714.05,
+  "tief": 47706.92,
+  "tag": "2026-12-15"
+ },
+ "sigma_punkte": 421,
+ "spanne": [
+  47135,
+  47977
+ ],
+ "ergebnis": null
+}
