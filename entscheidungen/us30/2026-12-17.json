@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-17",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Breite Erholung mit Chipwerten und Schwergewichten (+362 Pkt.), freundliches Europa und Futures über dem Kassakurs überwiegen leicht gegen steigende Renditen, starken Dollar und den Bear-Trend.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Lücke +0,65 %, seit Eröffnung +0,17 %, Kurs am Tageshoch 48.311",
+   "wirkung": "rueckenwind",
+   "grund": "Kurs hält die Lücke und steigt weiter"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +362 Pkt.; CAT +100, GS +84, MSFT +75, NVDA +53",
+   "wirkung": "rueckenwind",
+   "grund": "breite Gewinne, nur HD und MCD leicht im Minus"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Erstanträge 181 Tsd. vs. Prognose 194 Tsd.; Philly Fed 2,3 vs. Prognose 12",
+   "wirkung": "neutral",
+   "grund": "starker Arbeitsmarkt, schwache Industrie – gleichen sich aus"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,92 %, Euro Stoxx 50 +1,11 %, Nikkei +2,99 %, CSI 300 −0,07 %",
+   "wirkung": "rueckenwind",
+   "grund": "Risikofreude in Europa und Japan"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed Jan. 2027: 84 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "weitere Zinserhöhung fast eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,77 % (+6 Bp.), 10J 4,96 % (+6 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "steigende Renditen bremsen Bewertungen"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,07 %, LQD −0,26 %",
+   "wirkung": "neutral",
+   "grund": "kein Stress im Hochzinsbereich"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 80,46 (+2,71 %), Brent 86,97, EUR/USD 1,0703 (−0,52 %)",
+   "wirkung": "gegenwind",
+   "grund": "teures Öl und starker Dollar"
+  },
+  {
+   "name": "Trend",
+   "wert": "Dow unter 21-/50-/200-Tage-Schnitt; großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Erholung im Abwärtstrend"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "S&P-Future Hebelfonds netto −158 Tsd. (+70 Tsd.)",
+   "wirkung": "rueckenwind",
+   "grund": "Short-Eindeckungen können Erholung verlängern"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "NVDA +7 % (Lutnick-Anhörung), CAT nach Barclays-Hochstufung",
+   "wirkung": "rueckenwind",
+   "grund": "Chipwerte und Zykliker ziehen"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Dollar stark, Bowman warnt vor Inflation",
+   "wirkung": "gegenwind",
+   "grund": "falkenhafter Unterton"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "Nike und Micron nach Börsenschluss, kein Fed-Entscheid",
+   "wirkung": "neutral",
+   "grund": "kein großes Ereignisrisiko vor 22:00"
+  }
+ ],
+ "vola_pct": 20.2,
+ "vola_quelle": "VXD 2026-12-16T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 48312,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 48312,
+  "zeit": 1797517964,
+  "zeit_iso": "2026-12-17T14:32:44+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 47916.4219,
+  "hoch": 48094.78,
+  "tief": 47513.97,
+  "tag": "2026-12-16"
+ },
+ "sigma_punkte": 613,
+ "spanne": [
+  47699,
+  48925
+ ],
+ "ergebnis": null
+}
