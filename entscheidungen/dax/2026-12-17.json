@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-17",
+ "richtung": "long",
+ "score": 3,
+ "grund": "Starke Vorgaben aus den USA (Nasdaq 100 +2,04 %) und Asien (Nikkei +2,99 %) tragen die Erholung über die 25.000 und die 200-Tage-Linie; die voll eingepreiste EZB-Erhöhung um 14:15 und der Bear-Trend bremsen.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 +1,17 %, Nasdaq 100 +2,04 %, Dow +0,43 %; Futures fester",
+   "wirkung": "rueckenwind",
+   "grund": "Chip-Erholung (Nvidia, Micron) nach Tiefs"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "25.047 um 09:02, +0,90 % zum Schluss 24.823",
+   "wirkung": "rueckenwind",
+   "grund": "Lücke nach oben, zurück über 25.000 und die 200-Tage-Linie"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +2,99 %, Shanghai −0,17 %, CSI 300 −0,07 %, Hang Seng −0,40 %",
+   "wirkung": "rueckenwind",
+   "grund": "Japan stark, China neutral"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "US-Einzelhandel November unverändert, im Rahmen; ifo 10:00, Eurozone-HVPI 11:00 offen",
+   "wirkung": "neutral",
+   "grund": "keine Überraschung"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "EZB heute +25 Bp. erwartet (2,75 %), Fed 27.01. 82 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "Zinserhöhungszyklus auf beiden Seiten"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,14 % (+4 Bp. vs. Vortag), US 10J 4,93 % live (+3 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "Renditen steigen"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG +0,01 %, LQD −0,40 %",
+   "wirkung": "neutral",
+   "grund": "kein Stress im Hochzins"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 86,06 USD, EUR/USD 1,0681 (−0,73 %)",
+   "wirkung": "neutral",
+   "grund": "schwacher Euro hilft Exporteuren, Öl hoch"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21T (25.427) und 50T (25.639), an 200T (25.058); großer Trend Bear seit 11.12.",
+   "wirkung": "gegenwind",
+   "grund": "Trend gegen Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 14.12.: Hebel-Fonds S&P −158.377 (+70.501)",
+   "wirkung": "rueckenwind",
+   "grund": "Short-Eindeckung läuft"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Siemens: 105 S-Bahnen für Rhein-Main, vorbörslich +2 %",
+   "wirkung": "rueckenwind",
+   "grund": "Schwergewicht mit Auftrag"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: EZB-Erhöhung voll eingepreist, Botschaft nicht taubenhaft",
+   "wirkung": "neutral",
+   "grund": "kein Aktiensignal"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "ifo 10:00, HVPI 11:00, BoE 13:00, EZB 14:15/14:45, US-Daten 14:30",
+   "wirkung": "gegenwind",
+   "grund": "hohes Ereignisrisiko am Nachmittag"
+  }
+ ],
+ "vola_pct": 18.89,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-16, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25047,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25047,
+  "zeit": 1797494578,
+  "zeit_iso": "2026-12-17T08:02:58.036000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.994,
+ "vortag": {
+  "schluss": 24823.3691,
+  "hoch": 25054.23,
+  "tief": 24778.39,
+  "tag": "2026-12-16"
+ },
+ "sigma_punkte": 297,
+ "spanne": [
+  24750,
+  25344
+ ],
+ "ergebnis": null
+}
