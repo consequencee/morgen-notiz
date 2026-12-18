@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-18",
+ "richtung": "short",
+ "score": 3,
+ "grund": "Nach dem Plus von über 1.000 Punkten gibt der Dow die Eröffnungslücke ab und steht am Tagestief; schwächere Kreditanleihen, Bear-Trend, Micron/Nike-Enttäuschung und Hexensabbat überwiegen knapp die breite Unterstützung der Dow-Werte.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Lücke +0,38 %, seit Eröffnung −0,12 %, Kurs am Tagestief 49.102",
+   "wirkung": "gegenwind",
+   "grund": "Lücke wird abverkauft"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +135 Pkt.; IBM +28, Microsoft +23, Amgen −15",
+   "wirkung": "rueckenwind",
+   "grund": "breite Unterstützung"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Leistungsbilanz Q3 −361,4 Mrd. USD vs. Prognose ca. −300 bis −320 Mrd.",
+   "wirkung": "neutral",
+   "grund": "kaum marktbewegend"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,62 %, Euro Stoxx 50 +0,53 %, Nikkei +1,20 %",
+   "wirkung": "rueckenwind",
+   "grund": "freundliche Vorgaben"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 86 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "Erhöhung fast sicher"
+  },
+  {
+   "name": "Renditen",
+   "wert": "2J 4,81 %, 10J 4,98 % (±0–1 Bp.)",
+   "wirkung": "neutral",
+   "grund": "hoch, aber stabil"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,50 %, LQD −0,35 %",
+   "wirkung": "gegenwind",
+   "grund": "Anleihe-ETFs schwächer"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 80,89 (−0,76 %), Brent 88,07 (−1,77 %), EUR/USD 1,0689 (+0,17 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Öl billiger, Dollar pausiert"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21/50/200-Tage-Schnitt; großer Trend Bear seit 28.10.",
+   "wirkung": "rueckenwind",
+   "grund": "Bear passt zur Short-Richtung"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "S&P-Future Hedgefonds netto −158.377 (+70.501)",
+   "wirkung": "neutral",
+   "grund": "Eindeckungen laufen"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Nike −3,5 % nach Zahlen, Nvidia −1,3 % nach Micron-Ausblick",
+   "wirkung": "gegenwind",
+   "grund": "Enttäuschungen"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Dollar pausiert, Fed-Erhöhung im Januar möglich",
+   "wirkung": "neutral",
+   "grund": "keine Wende"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "16:00 Uni Michigan, 17:00 Bowman, großer Verfallstag",
+   "wirkung": "neutral",
+   "grund": "Verfall sorgt für Schwankungen"
+  }
+ ],
+ "vola_pct": 16.97,
+ "vola_quelle": "VXD 2026-12-17T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 49102,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 49102,
+  "zeit": 1797604357,
+  "zeit_iso": "2026-12-18T14:32:37+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 48973.7891,
+  "hoch": 48985.3,
+  "tief": 48154.67,
+  "tag": "2026-12-17"
+ },
+ "sigma_punkte": 523,
+ "spanne": [
+  48579,
+  49625
+ ],
+ "ergebnis": null
+}
