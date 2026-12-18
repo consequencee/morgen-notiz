@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-18",
+ "richtung": "long",
+ "score": 2,
+ "grund": "US-Rekorderholung (Nasdaq 100 +4,39 %) und feste US-Futures überwiegen knapp gegen Micron-Dämpfer, Zinsdruck und Bear-Trend.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 +3,19 %, Nasdaq 100 +4,39 %; Futures +0,47 % / +0,24 %",
+   "wirkung": "rueckenwind",
+   "grund": "Größter Tagesgewinn seit 23.11., alle Sektoren im Plus, Futures halten trotz Micron"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "25.183 um 09:04, +0,03 %",
+   "wirkung": "neutral",
+   "grund": "Flacher Start, der DAX hat den späten US-Schub schon gestern Abend teils vorweggenommen"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +1,20 %, Shanghai +0,10 %, CSI 300 −0,05 %, Hang Seng +0,32 %",
+   "wirkung": "rueckenwind",
+   "grund": "Japan fest trotz BoJ-Erhöhung, China ruhig"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "Erzeugerpreise Nov. +8,5 % J/J",
+   "wirkung": "gegenwind",
+   "grund": "Stärkster Anstieg seit Feb. 2023, nährt Zinssorgen"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "EZB 2,75 % (falkenhaft), Fed 27.01.: 84 % für +25 Bp., BoJ 1,50 %",
+   "wirkung": "gegenwind",
+   "grund": "Notenbanken straffen weiter"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,19 % (+1 Bp.), US 10J 4,97 % (unv.)",
+   "wirkung": "neutral",
+   "grund": "Hohes Niveau, heute kaum Bewegung"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,24 %, LQD −0,19 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress im Hochzins"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 87,39 (−2,53 %), EUR/USD 1,0723 (+0,48 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Fallender Ölpreis entlastet Inflationssorgen"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21-/50-Tage-Schnitt, über 200-Tage; großer Trend Bear",
+   "wirkung": "gegenwind",
+   "grund": "Bear passt nicht zu Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 14.12.: Hebel-Fonds S&P −158.377 (+70.501)",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Micron nachbörslich −4 bis −6 %; Infineon, Omterra vorbörslich −1 bis −2 %",
+   "wirkung": "gegenwind",
+   "grund": "KI-nahe Gewinner von gestern geben nach"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Notenbanken bleiben 2027 falkenhaft",
+   "wirkung": "gegenwind",
+   "grund": "Zinsumfeld bleibt Belastung"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "Großer Verfall (13:00), Uni Michigan 16:00",
+   "wirkung": "neutral",
+   "grund": "Kein großer Makrotermin, Verfall kann Kurse schwanken lassen"
+  }
+ ],
+ "vola_pct": 15.54,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-17, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25183,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25183,
+  "zeit": 1797581093,
+  "zeit_iso": "2026-12-18T08:04:53.078000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.99,
+ "vortag": {
+  "schluss": 25175.5098,
+  "hoch": 25196.85,
+  "tief": 25003.9,
+  "tag": "2026-12-17"
+ },
+ "sigma_punkte": 245,
+ "spanne": [
+  24938,
+  25428
+ ],
+ "ergebnis": null
+}
