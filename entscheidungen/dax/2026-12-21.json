@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-21",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Starke Wall Street am Freitag, freundliches Asien und fallendes Öl tragen, die Vorbörse zeigt schon nach oben; dünner Weihnachtshandel und der Bear-Trend bremsen.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 +1,46 %, Nasdaq 100 +1,53 %; Futures Sonntagabend +0,1 bis +0,5 %",
+   "wirkung": "rueckenwind",
+   "grund": "Wall Street mit Wochengewinn, Futures halten das Plus"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 25.604 (+0,55 %), Eröffnung n/v",
+   "wirkung": "rueckenwind",
+   "grund": "Lücke nach oben, Tradegate-DAX steigt seit 7:39 Uhr"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +1,58 %, Hang Seng +0,90 %, Shanghai +0,12 %, CSI 300 −0,08 %",
+   "wirkung": "rueckenwind",
+   "grund": "Japan und Hongkong fest"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "n/v",
+   "wirkung": "neutral",
+   "grund": "Keine wichtigen Daten heute früh, Kalenderquelle ausgefallen"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 84 % für +25 Bp.; EZB 2,75 %",
+   "wirkung": "gegenwind",
+   "grund": "Notenbanken straffen weiter"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,18 % (±0), US 10J 4,99 % (+1 Bp.)",
+   "wirkung": "neutral",
+   "grund": "Hoch, aber heute ruhig"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,29 %, LQD −0,24 %",
+   "wirkung": "neutral",
+   "grund": "Leichte Schwäche, kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 87,44 (−2,87 %), EUR/USD 1,0677 (−0,50 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Billigeres Öl und schwächerer Euro helfen"
+  },
+  {
+   "name": "Trend",
+   "wert": "Über 21- und 200-Tage-Schnitt, unter 50-Tage; großer Trend Bear seit 11.12.",
+   "wirkung": "gegenwind",
+   "grund": "Großer Trend passt nicht zur Richtung"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 16.12.: Hebel-Fonds S&P −176.284 (−17.907)",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Infineon +2,5 %, Daimler Truck fest, MTU erholt",
+   "wirkung": "rueckenwind",
+   "grund": "Chip- und Lkw-Werte ziehen vorbörslich an"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Fed im Januar zu 85 % eingepreist, EUR/USD über 1,08 begrenzt",
+   "wirkung": "gegenwind",
+   "grund": "Falkenhafte Notenbanken"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "16:00 US-Verbrauchervertrauen, Richmond Fed",
+   "wirkung": "neutral",
+   "grund": "Kein großer Termin, dünner Handel"
+  }
+ ],
+ "vola_pct": 12.1,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-18, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 25604,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 25604,
+  "zeit": 1797840175,
+  "zeit_iso": "2026-12-21T08:02:55.832000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.994,
+ "vortag": {
+  "schluss": 25464.8809,
+  "hoch": 25483.46,
+  "tief": 25156.29,
+  "tag": "2026-12-18"
+ },
+ "sigma_punkte": 195,
+ "spanne": [
+  25409,
+  25799
+ ],
+ "ergebnis": null
+}
