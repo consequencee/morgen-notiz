@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-21",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Freundliche Eröffnung, breite Stütze der Schwergewichte (Microsoft) und starke Vorgaben aus Europa und Asien überwiegen steigende Renditen und den Bear-Trend.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 49.717 (+0,29 %), jetzt 49.833 (+0,23 % seit Eröffnung), Hoch/Tief 49.886/49.710",
+   "wirkung": "rueckenwind",
+   "grund": "Lücke wird ausgebaut, Kurs nahe Tageshoch"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +164 Pkt., Microsoft +68",
+   "wirkung": "rueckenwind",
+   "grund": "breite Stütze, Tech führt"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Chicago Fed Aktivitätsindex Nov.: Ist n/v",
+   "wirkung": "neutral",
+   "grund": "kaum marktbewegend"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +1,18 %, Euro Stoxx 50 +0,80 %, Nikkei +1,58 %, Hang Seng +0,95 %",
+   "wirkung": "rueckenwind",
+   "grund": "durchweg freundlich"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Jan. 84 % für +25 Bp., März 75 %",
+   "wirkung": "gegenwind",
+   "grund": "Fed-Erhöhung weiter weitgehend eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,85 %, 10J 5,02 % (+4 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "10J wieder über 5 %"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,05 %, LQD −0,19 %",
+   "wirkung": "neutral",
+   "grund": "kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 81,84 (+0,73 %), Brent 88,77, EUR/USD 1,0710",
+   "wirkung": "neutral",
+   "grund": "gemischt"
+  },
+  {
+   "name": "Trend",
+   "wert": "über 21-T-Schnitt, unter 50/200-T; großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Bear passt nicht zu Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "Hedgefonds S&P netto −176.284",
+   "wirkung": "neutral",
+   "grund": "Short-Polster kann Eindeckungen tragen"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Nvidia +2,4 % vor Hausabstimmung über Chip-Exportkontrollen",
+   "wirkung": "neutral",
+   "grund": "keine Zahlen von Dow-Werten"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: Dollar-Rally pausiert, Fed könnte im Januar erhöhen",
+   "wirkung": "neutral",
+   "grund": "keine neue US-Analyse"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "kein Fed-Entscheid, Feiertagswoche, PCE am Mittwoch",
+   "wirkung": "neutral",
+   "grund": "kein großes Ereignis bis Schluss"
+  }
+ ],
+ "vola_pct": 14.81,
+ "vola_quelle": "VXD 2026-12-18T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 49833,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 49833,
+  "zeit": 1797863554,
+  "zeit_iso": "2026-12-21T14:32:34+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 49574.6289,
+  "hoch": 49850.11,
+  "tief": 49019.63,
+  "tag": "2026-12-18"
+ },
+ "sigma_punkte": 463,
+ "spanne": [
+  49370,
+  50296
+ ],
+ "ergebnis": null
+}
