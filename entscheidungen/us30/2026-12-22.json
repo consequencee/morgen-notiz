@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-22",
+ "richtung": "long",
+ "score": 2,
+ "grund": "Der Dow hält sich trotz Chip-Ausverkauf im Plus, weil Umschichtung in defensive Schwergewichte (Amgen, Visa, McDonald's, Travelers, J&J) die Verluste von Caterpillar, Goldman und Nvidia übertrifft; Nasdaq-Schwäche, Fed-Erhöhungserwartung und Bear-Trend halten die Überzeugung niedrig.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 49.787 (Lücke −0,03 %), jetzt 49.846 (+0,12 % seit Eröffnung), Hoch/Tief 49.907/49.787",
+   "wirkung": "rueckenwind",
+   "grund": "Kleine Lücke nach unten sofort zurückgekauft, Tief bisher = Eröffnung"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +57 Pkt.; Caterpillar −78, Goldman −58, Nvidia −39; Amgen +44, Visa +28, McDonald's +25",
+   "wirkung": "rueckenwind",
+   "grund": "Defensive Werte gleichen KI-nahe Verlierer mehr als aus"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "Kalender n/v; Verbrauchervertrauen Conference Board 16:00 (Prognose n/v, Erwartung Verbesserung)",
+   "wirkung": "neutral",
+   "grund": "Keine 14:30-Überraschung bekannt"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,54 %, Euro Stoxx 50 +0,14 %; Nikkei −0,69 %, Shanghai −0,59 %, Hang Seng +0,07 %",
+   "wirkung": "neutral",
+   "grund": "Europa freundlich, Asien schwach"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "27.01.2027: 84 % für +25 Bp., März 80 %",
+   "wirkung": "gegenwind",
+   "grund": "Fed bleibt auf Erhöhungskurs"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,85 % (−1 Bp.), 10J 5,01 % (unv.)",
+   "wirkung": "neutral",
+   "grund": "Hoch, aber stabil"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG −0,06 %, LQD −0,01 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 84,51 (+3,14 %), Brent 91,37 (+0,84 %), EUR/USD 1,0707 (+0,24 %)",
+   "wirkung": "gegenwind",
+   "grund": "Ölsprung belastet Inflationserwartung; Chevron profitiert"
+  },
+  {
+   "name": "Trend",
+   "wert": "49.846 über 21-T (49.818), unter 50-T (51.051) und 200-T (50.840); großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Bear passt nicht zur Long-Richtung"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 16.12.: Hedgefonds S&P netto −176.284",
+   "wirkung": "neutral",
+   "grund": "Short-Polster, kein Extrem"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Kongress verabschiedet Chip-Exportgesetz (House 331:0); Nvidia vorbörslich ca. −5 %",
+   "wirkung": "gegenwind",
+   "grund": "Belastet KI-Komplex inkl. Caterpillar"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: keine neue US-Analyse; zuletzt Dollar-Rally pausiert, Fed könnte im Januar erhöhen",
+   "wirkung": "neutral",
+   "grund": "Nichts Neues"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "16:00 Verbrauchervertrauen; kein Fed-Entscheid; Feiertagswoche",
+   "wirkung": "neutral",
+   "grund": "Kein großes Ereignisrisiko"
+  }
+ ],
+ "vola_pct": 14.44,
+ "vola_quelle": "VXD 2026-12-21T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 49846,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 49846,
+  "zeit": 1797949951,
+  "zeit_iso": "2026-12-22T14:32:31+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.994,
+ "vortag": {
+  "schluss": 49799.8281,
+  "hoch": 49931.82,
+  "tief": 49654.39,
+  "tag": "2026-12-21"
+ },
+ "sigma_punkte": 452,
+ "spanne": [
+  49394,
+  50298
+ ],
+ "ergebnis": null
+}
