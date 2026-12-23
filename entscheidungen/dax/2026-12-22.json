@@ -106,5 +106,17 @@
   25833,
   26165
  ],
- "ergebnis": null
+ "ergebnis": {
+  "einstieg": 25999,
+  "schluss": 25950.16,
+  "bewegung_punkte": -49,
+  "eroeffnung": 25971.28,
+  "hoch": 26069,
+  "tief": 25842.73,
+  "in_spanne": true,
+  "ausgang": "Schluss",
+  "punkte": -49,
+  "richtig": false,
+  "punkte_ohne_marken": -49
+ }
 }

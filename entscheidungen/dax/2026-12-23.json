@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-23",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Fester Start über 26.000, fallender Ölpreis und Bull-Trend überwiegen; die US-PCE-Preise um 14:30 und Renditen über 5 % sind das Risiko.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 −0,42 %, Nasdaq 100 −1,33 %, Dow −0,04 %; Futures S&P +0,14 %, Nasdaq +0,17 %",
+   "wirkung": "neutral",
+   "grund": "Chip-Ausverkauf gestern, Futures erholen sich leicht"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "26.182 um 09:04, +0,93 % zum Xetra-Schluss 25.939,93",
+   "wirkung": "rueckenwind",
+   "grund": "Deutlich fester Start über 26.000"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei −2,02 %, Shanghai −1,26 %, CSI 300 −0,68 %, Hang Seng +1,85 %",
+   "wirkung": "gegenwind",
+   "grund": "Chip-Exportgesetz belastet Japan und Taiwan"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "n/v",
+   "wirkung": "neutral",
+   "grund": "Keine deutschen Daten heute früh, Kalender ausgefallen"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 84 % für +25 Bp.; EZB-Einlagensatz ab heute 2,75 %",
+   "wirkung": "gegenwind",
+   "grund": "Beide Notenbanken straffen"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,23 %, US 10J 5,01 %",
+   "wirkung": "gegenwind",
+   "grund": "US-Rendite über 5 %, Bund laut Bundesbank +3 Bp."
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,05 %, LQD −0,05 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 89,58 USD (−4,60 %), EUR/USD 1,0681 (−0,23 %)",
+   "wirkung": "rueckenwind",
+   "grund": "USA und Israel planen keine neuen Iran-Angriffe, Öl gibt nach"
+  },
+  {
+   "name": "Trend",
+   "wert": "Über 21-, 50-, 200-Tage-Schnitt; großer Trend Bull seit 21.12.",
+   "wirkung": "rueckenwind",
+   "grund": "Trend passt zur Richtung"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 16.12.: Hebel-Fonds S&P netto −176.284",
+   "wirkung": "neutral",
+   "grund": "Keine Extreme"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Infineon und SAP gestern schwach",
+   "wirkung": "neutral",
+   "grund": "Keine großen eigenen Nachrichten der Schwergewichte"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: falkenhafte EZB, starker Dollar",
+   "wirkung": "gegenwind",
+   "grund": "Zinsdruck bleibt"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "14:30 US-PCE-Preise, BIP Q3, Auftragseingänge langlebiger Güter, Erstanträge",
+   "wirkung": "gegenwind",
+   "grund": "Großes Inflationsrisiko im dünnen Handel"
+  }
+ ],
+ "vola_pct": 15.54,
+ "vola_quelle": "VDAX 2026-12-22T16:30:00.000+00:00, onvista.de (VDAX, berechnet 9:15–17:30 Uhr)",
+ "referenz": 26182,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 26182,
+  "zeit": 1798013057,
+  "zeit_iso": "2026-12-23T08:04:17.185000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.992,
+ "vortag": {
+  "schluss": 25786.9707,
+  "hoch": 25809,
+  "tief": 25619.57,
+  "tag": "2026-12-21"
+ },
+ "sigma_punkte": 255,
+ "spanne": [
+  25927,
+  26437
+ ],
+ "ergebnis": null
+}
