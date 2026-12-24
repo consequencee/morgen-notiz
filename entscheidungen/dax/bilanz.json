@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-23",
+ "stand": "2026-12-24",
  "regeln": "Xetra bis 17:30; Richtung vom Kurs zur Notiz bis Schluss; Range ±1 σ",
  "gesamt": {
-  "trades": 34,
-  "richtung_richtig_pct": 41,
-  "punkte_summe": -627,
-  "punkte_schnitt": -18
+  "trades": 35,
+  "richtung_richtig_pct": 43,
+  "punkte_summe": -503,
+  "punkte_schnitt": -14
  },
  "nach_score": {
   "1–3": {
@@ -15,38 +15,22 @@
    "punkte_schnitt": -9
   },
   "4–6": {
-   "trades": 13,
-   "richtung_richtig_pct": 31,
-   "punkte_summe": -433,
-   "punkte_schnitt": -33
+   "trades": 14,
+   "richtung_richtig_pct": 36,
+   "punkte_summe": -309,
+   "punkte_schnitt": -22
   },
   "7–10": {
    "trades": 0
   }
  },
  "spanne": {
-  "tage": 35,
+  "tage": 36,
   "treffer_pct": 69,
   "soll_pct": 68
  },
  "kein_trade_tage": 1,
  "letzte": [
-  {
-   "datum": "2026-11-25",
-   "richtung": "short",
-   "score": 3,
-   "einstieg": 25084,
-   "schluss": 24702.1309,
-   "bewegung_punkte": -382,
-   "eroeffnung": 25083.98,
-   "hoch": 25151.42,
-   "tief": 24698.22,
-   "in_spanne": false,
-   "ausgang": "Schluss",
-   "punkte": 382,
-   "richtig": true,
-   "punkte_ohne_marken": 382
-  },
   {
    "datum": "2026-11-26",
    "richtung": "long",
@@ -349,6 +333,22 @@
    "punkte": -49,
    "richtig": false,
    "punkte_ohne_marken": -49
+  },
+  {
+   "datum": "2026-12-23",
+   "richtung": "long",
+   "score": 4,
+   "einstieg": 26182,
+   "schluss": 26305.6191,
+   "bewegung_punkte": 124,
+   "eroeffnung": 26165.75,
+   "hoch": 26419.69,
+   "tief": 26116.01,
+   "in_spanne": true,
+   "ausgang": "Schluss",
+   "punkte": 124,
+   "richtig": true,
+   "punkte_ohne_marken": 124
   }
  ]
 }
