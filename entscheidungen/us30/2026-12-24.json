@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-24",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Die Eröffnungslücke hält, alle 30 Werte liegen im Plus und die verlängerte Handelsruhe mit China stützt; Gegenargumente sind der Bear-Trend und die eingepreiste Fed-Erhöhung im Januar.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 50.235 (+0,26 %), jetzt 50.267 (+0,06 % seit Eröffnung)",
+   "wirkung": "rueckenwind",
+   "grund": "Lücke nach oben hält, Tief = Eröffnung"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +152 Pkt.; Microsoft +24, Visa +21, Amgen +16",
+   "wirkung": "rueckenwind",
+   "grund": "breite Stärke"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "keine; Erstanträge gestern 181.000 vs. 190.000",
+   "wirkung": "neutral",
+   "grund": "Arbeitsmarkt robust, aber stützt Fed-Erhöhung"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "Euro Stoxx 50 ±0,00 %, DAX geschlossen; Nikkei +0,70 %, Hang Seng +0,46 %",
+   "wirkung": "rueckenwind",
+   "grund": "Asien fest"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "84 % für +25 Bp. am 27.01.",
+   "wirkung": "gegenwind",
+   "grund": "Fed-Erhöhung eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "2J 4,86 %, 10J 5,02 % (−1 Bp.)",
+   "wirkung": "neutral",
+   "grund": "hohes Niveau, leicht fallend"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG +0,05 %, LQD +0,05 %",
+   "wirkung": "neutral",
+   "grund": "kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 81,29 (−3,62 %), EUR/USD 1,0710 (+0,07 %)",
+   "wirkung": "rueckenwind",
+   "grund": "fallendes Öl dämpft Inflation"
+  },
+  {
+   "name": "Trend",
+   "wert": "über 21-Tage-, unter 50-/200-Tage-Schnitt; großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Bear passt nicht zu Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "Hedgefonds S&P netto −376.183 (−199.899)",
+   "wirkung": "rueckenwind",
+   "grund": "Short-Polster kann Eindeckungen auslösen"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "US-China-Handelsruhe verlängert, Chipwerte fest",
+   "wirkung": "rueckenwind",
+   "grund": "Entlastung für Industrie und Tech"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING: keine neue US-Analyse",
+   "wirkung": "neutral",
+   "grund": "keine neue Sicht"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "verkürzter Handel bis 13:00 New York, Freitag geschlossen",
+   "wirkung": "neutral",
+   "grund": "dünner Handel, kein Ereignisrisiko"
+  }
+ ],
+ "vola_pct": 13.2,
+ "vola_quelle": "VXD 2026-12-23T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 50267,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50267,
+  "zeit": 1798122754,
+  "zeit_iso": "2026-12-24T14:32:34+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 50106.4609,
+  "hoch": 50118.84,
+  "tief": 49794.08,
+  "tag": "2026-12-23"
+ },
+ "sigma_punkte": 417,
+ "spanne": [
+  49850,
+  50684
+ ],
+ "ergebnis": null
+}
