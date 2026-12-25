@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-25",
+ "richtung": "kein",
+ "score": null,
+ "grund": "NYSE am 1. Weihnachtsfeiertag geschlossen – keine Tagesentscheidung; nächster Handelstag Montag, 28.12.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "NYSE geschlossen; letzter Schluss 50.539,15 (24.12., +0,86 %)",
+   "wirkung": "neutral",
+   "grund": "kein Handel heute"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "24.12.: Summe +429 Pkt., Visa +41, Microsoft +40, IBM +27",
+   "wirkung": "rueckenwind",
+   "grund": "breite Stärke zum Feiertag"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "keine (Feiertag), Kalender n/v",
+   "wirkung": "neutral",
+   "grund": "Feiertag"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "Nikkei −0,61 %, Shanghai −0,73 %; Europa geschlossen",
+   "wirkung": "gegenwind",
+   "grund": "leichte Abgaben in Asien"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 86 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "Erhöhung eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,86 %, 10J 5,03 %",
+   "wirkung": "gegenwind",
+   "grund": "10J über 5 %"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG +0,22 %, LQD +0,01 %",
+   "wirkung": "neutral",
+   "grund": "kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 80,93 (−0,44 %), Brent 90,80 (+0,17 %), EUR/USD 1,0716",
+   "wirkung": "neutral",
+   "grund": "kaum Bewegung"
+  },
+  {
+   "name": "Trend",
+   "wert": "über 21T, unter 50T/200T; großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Bear-Trend"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 21.12.: Hebel-Fonds S&P −376.183",
+   "wirkung": "rueckenwind",
+   "grund": "Short-Polster"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "keine neuen Meldungen",
+   "wirkung": "neutral",
+   "grund": "Feiertagsruhe"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING ohne neue US-Analyse seit 18.12.",
+   "wirkung": "neutral",
+   "grund": "Feiertagspause"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "NYSE geschlossen; nächster Handel Mo 28.12.",
+   "wirkung": "neutral",
+   "grund": "Feiertag"
+  }
+ ],
+ "vola_pct": 13.01,
+ "vola_quelle": "VXD 2026-12-24T18:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 50539,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50539,
+  "zeit": 1798138251,
+  "zeit_iso": "2026-12-24T18:50:51+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 1.0,
+ "vortag": {
+  "schluss": 50539.1484,
+  "hoch": 50554.51,
+  "tief": 50223.47,
+  "tag": "2026-12-24"
+ },
+ "sigma_punkte": 414,
+ "spanne": [
+  50125,
+  50953
+ ],
+ "ergebnis": null
+}

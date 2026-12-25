@@ -106,5 +106,17 @@
   49850,
   50684
  ],
- "ergebnis": null
+ "ergebnis": {
+  "einstieg": 50267,
+  "schluss": 50539.15,
+  "bewegung_punkte": 272,
+  "eroeffnung": 50234.93,
+  "hoch": 50554.51,
+  "tief": 50223.47,
+  "in_spanne": true,
+  "ausgang": "Schluss (verkürzter Handel bis 13:00 New York, manuell nachgetragen)",
+  "punkte": 272,
+  "richtig": true,
+  "punkte_ohne_marken": 272
+ }
 }
