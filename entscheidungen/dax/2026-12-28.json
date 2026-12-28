@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-28",
+ "richtung": "short",
+ "score": 3,
+ "grund": "US-Futures rutschen wegen des neuen Chip-Exportgesetzes gegen China ab (Nasdaq-Future −1,44 %), Hongkong fällt um 1,55 %. Das kleine DAX-Plus zum Start dürfte bei dünnem Feiertagshandel kaum halten, obwohl der große Trend auf Bull steht.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 +0,71 %, Nasdaq 100 +0,50 % (24.12.); Futures jetzt S&P −0,67 %, Nasdaq −1,44 %",
+   "wirkung": "gegenwind",
+   "grund": "Die Futures stehen am Tagestief, Grund ist das Chip-Exportgesetz"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 26.370 (+0,24 %), Eröffnung n/v",
+   "wirkung": "rueckenwind",
+   "grund": "Leichter Aufschlag, holt die Wall-Street-Gewinne vom 24.12. nach"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei −0,49 %, Shanghai −0,11 %, CSI 300 −0,07 %, Hang Seng −1,55 %",
+   "wirkung": "gegenwind",
+   "grund": "Hongkong schwach, Technologie unter Druck"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "keine Daten heute früh, Kalenderquelle ausgefallen",
+   "wirkung": "neutral",
+   "grund": "Ruhiger Kalender"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 84 % für +25 Bp.; EZB-Einlagensatz 2,75 %",
+   "wirkung": "gegenwind",
+   "grund": "Straffung eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,25 % (−1 Bp.), US 10J 5,02 % (−1 Bp.)",
+   "wirkung": "neutral",
+   "grund": "Kaum Bewegung, Niveau hoch"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG +0,22 %, LQD +0,01 % (24.12.)",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 89,34 USD (−1,61 %), EUR/USD 1,0679 (+0,04 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Fallender Ölpreis entlastet"
+  },
+  {
+   "name": "Trend",
+   "wert": "Über 21-/50-/200-Tage-Schnitt; großer Trend Bull seit 21.12.",
+   "wirkung": "gegenwind",
+   "grund": "Trend spricht gegen Short"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 21.12.: Hebel-Fonds S&P netto −376.183 (Woche −199.899)",
+   "wirkung": "neutral",
+   "grund": "Hohe Shorts, Eindeckungsrisiko"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Rheinmetall vorbörslich vorn, Goldman senkt Telekom-Ziel, Chipgesetz trifft Infineon",
+   "wirkung": "neutral",
+   "grund": "Gemischt"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING THINK ohne neue Analysen seit 23.12.",
+   "wirkung": "neutral",
+   "grund": "Feiertagspause"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "keine großen Termine; London geschlossen",
+   "wirkung": "neutral",
+   "grund": "Dünne Liquidität"
+  }
+ ],
+ "vola_pct": 14.52,
+ "vola_quelle": "VDAX 2026-12-23T16:30:00.000+00:00, onvista.de (VDAX, berechnet 9:15–17:30 Uhr)",
+ "referenz": 26370,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 26370,
+  "zeit": 1798445055,
+  "zeit_iso": "2026-12-28T08:04:15.325000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.992,
+ "vortag": {
+  "schluss": 26305.6191,
+  "hoch": 26419.69,
+  "tief": 26116.01,
+  "tag": "2026-12-23"
+ },
+ "sigma_punkte": 240,
+ "spanne": [
+  26130,
+  26610
+ ],
+ "ergebnis": null
+}
