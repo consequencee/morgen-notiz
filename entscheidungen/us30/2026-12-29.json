@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-29",
+ "richtung": "short",
+ "score": 3,
+ "grund": "Die 10-jährige US-Rendite steigt über 5 %, Anleihe-ETFs geben nach und der Kuba-Konflikt verschärft sich; der Bear-Trend passt dazu, nur die Schwergewichte und das billige Öl stützen.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Eröffnung 50.456 (−0,05 %), jetzt 50.485 (+0,06 % seit Eröffnung)",
+   "wirkung": "neutral",
+   "grund": "Kleine Lücke, enge Spanne 50.441–50.496, kein Impuls"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe +19 Pkt., Goldman +19",
+   "wirkung": "rueckenwind",
+   "grund": "Goldman Sachs trägt fast allein"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "keine marktbewegenden Daten",
+   "wirkung": "neutral",
+   "grund": "Verbrauchervertrauen kam schon am 22.12."
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,03 %, Euro Stoxx +0,04 %, Nikkei +1,35 %",
+   "wirkung": "rueckenwind",
+   "grund": "Asien fest, Europa stabil"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "27.01.: 84 % für +25 Bp., März 80 %",
+   "wirkung": "gegenwind",
+   "grund": "Fed bleibt im Erhöhungskurs"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,87 % (+2 Bp.), 10J 5,07 % (+3 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "10J wieder über 5 %"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,11 %, LQD −0,27 %",
+   "wirkung": "gegenwind",
+   "grund": "Anleihe-ETFs geben nach"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 88,00 (−2,38 %), WTI 79,84, EUR/USD 1,0683",
+   "wirkung": "rueckenwind",
+   "grund": "Billigeres Öl entlastet"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 50- und 200-Tage-Schnitt, Bear seit 28.10.",
+   "wirkung": "rueckenwind",
+   "grund": "Bear passt zur Short-Richtung"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "Hedgefonds S&P-Future netto −376.183",
+   "wirkung": "rueckenwind",
+   "grund": "Großes Short-Polster kann Eindeckungen auslösen"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Kuba bricht Beziehungen ab, Trump: weitere Angriffe möglich",
+   "wirkung": "gegenwind",
+   "grund": "Geopolitisches Risiko steigt"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING ohne neue US-Analyse seit 18.12.",
+   "wirkung": "neutral",
+   "grund": "Kein Impuls"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "Auktion 7J Treasuries 44 Mrd. USD, Fed-Protokoll erst Mi",
+   "wirkung": "gegenwind",
+   "grund": "Weiteres Angebot bei steigenden Renditen"
+  }
+ ],
+ "vola_pct": 13.88,
+ "vola_quelle": "VXD 2026-12-28T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 50485,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50485,
+  "zeit": 1798554758,
+  "zeit_iso": "2026-12-29T14:32:38+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 50481.9219,
+  "hoch": 50549.64,
+  "tief": 50309.73,
+  "tag": "2026-12-28"
+ },
+ "sigma_punkte": 440,
+ "spanne": [
+  50045,
+  50925
+ ],
+ "ergebnis": null
+}
