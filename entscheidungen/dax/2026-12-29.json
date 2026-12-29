@@ -1,0 +1,110 @@
+{
+ "bericht": "dax",
+ "datum": "2026-12-29",
+ "richtung": "long",
+ "score": 4,
+ "grund": "Asien fest, Ölpreis fällt, schwächerer Euro und Bull-Trend überwiegen steigende Renditen und eine flache Wall Street.",
+ "signale": [
+  {
+   "name": "Vorgaben USA",
+   "wert": "S&P 500 -0,16 %, Nasdaq 100 -0,28 %; Futures +0,03 % / +0,14 %",
+   "wirkung": "neutral",
+   "grund": "Leichte Verluste nach Kuba-Angriff und Chipgesetz, Futures stabil"
+  },
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "Indikation 26.487 (+0,12 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Kleiner Aufschlag, Eröffnung noch n/v"
+  },
+  {
+   "name": "Asien & China",
+   "wert": "Nikkei +1,35 %, Hang Seng +0,65 %, Shanghai +0,25 %, CSI 300 +0,31 %",
+   "wirkung": "rueckenwind",
+   "grund": "Breit im Plus"
+  },
+  {
+   "name": "Datenüberraschungen",
+   "wert": "keine Daten",
+   "wirkung": "neutral",
+   "grund": "Kalenderquelle ausgefallen, Feiertagswoche"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 84 % für +25 Bp.",
+   "wirkung": "gegenwind",
+   "grund": "Zinserhöhung erwartet"
+  },
+  {
+   "name": "Renditen",
+   "wert": "Bund 10J 3,30 % (+5 Bp.), US 10J 5,08 % (+4 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "Renditen steigen"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG -0,10 %, LQD -0,12 %",
+   "wirkung": "neutral",
+   "grund": "Kein Stress"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "Brent 88,27 (-2,09 %), EUR/USD 1,0667 (-0,30 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Billigeres Öl, schwächerer Euro"
+  },
+  {
+   "name": "Trend",
+   "wert": "über 21/50/200-Tage-Schnitt, großer Trend Bull",
+   "wirkung": "rueckenwind",
+   "grund": "passt zu Long"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "Hebel-Fonds S&P stark short",
+   "wirkung": "neutral",
+   "grund": "Eindeckungsrisiko"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "Rheinmetall, Omterra vorbörslich fest",
+   "wirkung": "rueckenwind",
+   "grund": "Schwergewichte mit Rückenwind"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING Feiertagspause",
+   "wirkung": "neutral",
+   "grund": "keine neuen Analysen"
+  },
+  {
+   "name": "Termine bis 17:30",
+   "wert": "US-Hauspreise 15:00, UN-Sicherheitsrat 16:00",
+   "wirkung": "neutral",
+   "grund": "kein großer Termin"
+  }
+ ],
+ "vola_pct": 9.51,
+ "vola_quelle": "DAX-Tagesoption (Eurex ODAP) 2026-12-28, Eurex, tägliche Abrechnungspreise (dSettle) der DAX-Tagesoptionen ODAP; als Jahresvola ausgedrückt (σ Tag × √252)",
+ "referenz": 26487,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 26487,
+  "zeit": 1798531476,
+  "zeit_iso": "2026-12-29T08:04:36.691000+00:00",
+  "quelle": "Median der Echtzeit-Indikationen L&S, J.P. Morgan, UBS (onvista)"
+ },
+ "restzeit_anteil": 0.991,
+ "vortag": {
+  "schluss": 26454.5801,
+  "hoch": 26473.57,
+  "tief": 26308.46,
+  "tag": "2026-12-28"
+ },
+ "sigma_punkte": 158,
+ "spanne": [
+  26329,
+  26645
+ ],
+ "ergebnis": null
+}

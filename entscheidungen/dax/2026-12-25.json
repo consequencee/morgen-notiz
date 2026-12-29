@@ -106,5 +106,9 @@
   26065,
   26547
  ],
- "ergebnis": null
+ "ergebnis": {
+  "ausgang": "kein Handel (Börse geschlossen)",
+  "punkte": 0,
+  "richtig": null
+ }
 }
