@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2026-12-30",
+ "richtung": "long",
+ "score": 3,
+ "grund": "Ölpreis-Rutsch, feste Tech-Futures und Asien/Europa im Plus überwiegen knapp Renditen über 5 %, Bear-Trend und das Risiko eines straffen Fed-Protokolls um 20:00.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "50.434, Lücke −0,01 %, seit Eröffnung −0,03 %",
+   "wirkung": "neutral",
+   "grund": "Kein Impuls, enge Spanne 50.413–50.449."
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "Summe −1 Pkt.; Amgen +17, Cisco +15, Chevron −9",
+   "wirkung": "neutral",
+   "grund": "Ausgeglichen."
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "keine großen Daten, Kalender n/v",
+   "wirkung": "neutral",
+   "grund": "Nur Öllager (EIA) am Nachmittag."
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "DAX +0,35 %, Euro Stoxx +0,30 %, Hang Seng +1,01 %, Nikkei +0,50 %",
+   "wirkung": "rueckenwind",
+   "grund": "Breit fest."
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "84 % für +25 Bp. am 27.01.",
+   "wirkung": "gegenwind",
+   "grund": "Fed erhöht weiter."
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,86 %, 10J 5,07 % (+1 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "Über 5 %."
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "HYG −0,05 %, LQD ±0,00 %",
+   "wirkung": "neutral",
+   "grund": "Ruhig."
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 77,31 (−2,05 %), Brent 85,33 (−4,52 %), EUR/USD 1,0616 (−0,56 %)",
+   "wirkung": "rueckenwind",
+   "grund": "Öl fällt deutlich, Dollar fester bremst etwas."
+  },
+  {
+   "name": "Trend",
+   "wert": "über 21-T, unter 50-/200-T; großer Trend Bear",
+   "wirkung": "gegenwind",
+   "grund": "Bear passt nicht zu Long."
+  },
+  {
+   "name": "Positionierung",
+   "wert": "Hedgefonds S&P-Future netto −376.183",
+   "wirkung": "rueckenwind",
+   "grund": "Short-Polster für Eindeckungen."
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "keine großen Dow-Nachrichten",
+   "wirkung": "neutral",
+   "grund": "Ruhiger Jahresausklang."
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING ohne neue US-Analyse",
+   "wirkung": "neutral",
+   "grund": "Feiertagspause."
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "Fed-Protokoll 20:00",
+   "wirkung": "gegenwind",
+   "grund": "Risiko eines straffen Tons."
+  }
+ ],
+ "vola_pct": 13.8,
+ "vola_quelle": "VXD 2026-12-29T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 50434,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 50434,
+  "zeit": 1798641168,
+  "zeit_iso": "2026-12-30T14:32:48+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 0.993,
+ "vortag": {
+  "schluss": 50455.9414,
+  "hoch": 50584.99,
+  "tief": 50344.04,
+  "tag": "2026-12-29"
+ },
+ "sigma_punkte": 437,
+ "spanne": [
+  49997,
+  50871
+ ],
+ "ergebnis": null
+}
