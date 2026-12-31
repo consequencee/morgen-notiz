@@ -1,18 +1,18 @@
 {
- "stand": "2026-12-30",
+ "stand": "2026-12-31",
  "regeln": "NYSE bis 16:00 New York; Richtung vom Kurs zur Notiz bis Schluss; Range ±1 σ",
  "gesamt": {
-  "trades": 35,
-  "richtung_richtig_pct": 51,
-  "punkte_summe": 24,
-  "punkte_schnitt": 1
+  "trades": 36,
+  "richtung_richtig_pct": 50,
+  "punkte_summe": -447,
+  "punkte_schnitt": -12
  },
  "nach_score": {
   "1–3": {
-   "trades": 15,
-   "richtung_richtig_pct": 53,
-   "punkte_summe": 562,
-   "punkte_schnitt": 37
+   "trades": 16,
+   "richtung_richtig_pct": 50,
+   "punkte_summe": 91,
+   "punkte_schnitt": 6
   },
   "4–6": {
    "trades": 20,
@@ -25,28 +25,12 @@
   }
  },
  "spanne": {
-  "tage": 36,
-  "treffer_pct": 61,
+  "tage": 37,
+  "treffer_pct": 59,
   "soll_pct": 68
  },
  "kein_trade_tage": 3,
  "letzte": [
-  {
-   "datum": "2026-12-02",
-   "richtung": "long",
-   "score": 4,
-   "einstieg": 51138,
-   "schluss": 51257.3203,
-   "bewegung_punkte": 119,
-   "eroeffnung": 50952.09,
-   "hoch": 51429.33,
-   "tief": 50952.09,
-   "in_spanne": true,
-   "ausgang": "Schluss",
-   "punkte": 119,
-   "richtig": true,
-   "punkte_ohne_marken": 119
-  },
   {
    "datum": "2026-12-03",
    "richtung": "short",
@@ -341,6 +325,22 @@
    "punkte": 29,
    "richtig": true,
    "punkte_ohne_marken": 29
+  },
+  {
+   "datum": "2026-12-30",
+   "richtung": "long",
+   "score": 3,
+   "einstieg": 50434,
+   "schluss": 49962.5117,
+   "bewegung_punkte": -471,
+   "eroeffnung": 50448.66,
+   "hoch": 50495.69,
+   "tief": 49858.83,
+   "in_spanne": false,
+   "ausgang": "Schluss",
+   "punkte": -471,
+   "richtig": false,
+   "punkte_ohne_marken": -471
   }
  ]
 }
