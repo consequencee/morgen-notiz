@@ -1,0 +1,110 @@
+{
+ "bericht": "us30",
+ "datum": "2027-01-01",
+ "richtung": "kein",
+ "score": null,
+ "grund": "NYSE an Neujahr geschlossen – keine Tagesentscheidung; nächster Handelstag Montag, 04.01.2027.",
+ "signale": [
+  {
+   "name": "Eröffnung & erste Minuten",
+   "wert": "NYSE geschlossen; letzter Schluss 49.520,78 (31.12., −0,88 %, Schluss nahe Tagestief)",
+   "wirkung": "gegenwind",
+   "grund": "schwacher Jahresausklang"
+  },
+  {
+   "name": "Schwergewichte heute",
+   "wert": "31.12.: Summe −447 Pkt., Visa −54, Caterpillar −39, IBM −39, Goldman −38",
+   "wirkung": "gegenwind",
+   "grund": "breite Schwäche"
+  },
+  {
+   "name": "US-Daten heute",
+   "wert": "keine (Feiertag), Kalender n/v",
+   "wirkung": "neutral",
+   "grund": "Feiertag"
+  },
+  {
+   "name": "Europa & Asien",
+   "wert": "Euro Stoxx 50 31.12. −0,17 %, Shanghai +0,76 %, Hang Seng +0,22 %; heute alles zu",
+   "wirkung": "neutral",
+   "grund": "gemischt, Feiertag"
+  },
+  {
+   "name": "Zinserwartung",
+   "wert": "Fed 27.01.: 88 % für +25 Bp., März 84 %",
+   "wirkung": "gegenwind",
+   "grund": "weitere Erhöhungen eingepreist"
+  },
+  {
+   "name": "Renditen",
+   "wert": "US 2J 4,98 %, 10J 5,20 % (+14 Bp.)",
+   "wirkung": "gegenwind",
+   "grund": "Renditesprung"
+  },
+  {
+   "name": "Kreditstress",
+   "wert": "FRED n/v; HYG −0,66 %, LQD −1,07 %",
+   "wirkung": "gegenwind",
+   "grund": "Anleihe-ETFs unter Druck"
+  },
+  {
+   "name": "Öl & Dollar",
+   "wert": "WTI 80,87 (+5,91 %), Brent 90,33 (+3,79 %), EUR/USD 1,0552",
+   "wirkung": "gegenwind",
+   "grund": "Ölsprung, starker Dollar"
+  },
+  {
+   "name": "Trend",
+   "wert": "unter 21T/50T/200T; großer Trend Bear seit 28.10.",
+   "wirkung": "gegenwind",
+   "grund": "Bear-Trend"
+  },
+  {
+   "name": "Positionierung",
+   "wert": "COT 28.12.: Hebel-Fonds S&P −435.924",
+   "wirkung": "rueckenwind",
+   "grund": "Short-Polster"
+  },
+  {
+   "name": "Unternehmensnachrichten",
+   "wert": "keine neuen Meldungen",
+   "wirkung": "neutral",
+   "grund": "Feiertagsruhe"
+  },
+  {
+   "name": "Profi-Sicht",
+   "wert": "ING ohne neue US-Analyse seit 18.12.",
+   "wirkung": "neutral",
+   "grund": "Feiertagspause"
+  },
+  {
+   "name": "Termine im Fenster",
+   "wert": "NYSE geschlossen; nächster Handel Mo 04.01.",
+   "wirkung": "neutral",
+   "grund": "Feiertag"
+  }
+ ],
+ "vola_pct": 15.15,
+ "vola_quelle": "VXD 2026-12-31T21:15:00.000Z, Yahoo Finance (^VXD, Cboe DJIA Volatility Index)",
+ "referenz": 49521,
+ "referenz_art": "Kurs zur Notiz",
+ "einstieg": {
+  "kurs": 49521,
+  "zeit": 1798752641,
+  "zeit_iso": "2026-12-31T21:30:41+00:00",
+  "quelle": "Yahoo Finance ^DJI"
+ },
+ "restzeit_anteil": 1.0,
+ "vortag": {
+  "schluss": 49520.7813,
+  "hoch": 49843.87,
+  "tief": 49236.86,
+  "tag": "2026-12-31"
+ },
+ "sigma_punkte": 473,
+ "spanne": [
+  49048,
+  49994
+ ],
+ "ergebnis": null
+}
